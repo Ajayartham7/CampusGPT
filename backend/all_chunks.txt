@@ -1,0 +1,1470 @@
+CVR COLLEGE KNOWLEDGE ASSISTANT
+COMPLETE VECTOR DATABASE CHUNKS
+================================================================================
+
+TOTAL CHUNKS: 168
+
+================================================================================
+CHUNK NUMBER: 1
+CHUNK ID: 2715b72f-94ea-4bfc-a9f1-f2b4e82f7c8b
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+COLLEGE: CVR College of Engineering
+LOCATION: Vastunagar, Mangalpalli Village, Ibrahimpatnam Mandal, Ranga Reddy District, Telangana - 501510
+EAMCET CODE: CVRH
+TYPE: Private Engineering College
+
+================================================================================
+CHUNK NUMBER: 2
+CHUNK ID: 92fa235d-a351-46a1-a05b-3a54f562168f
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+TYPE: Private Engineering College
+AFFILIATION: Jawaharlal Nehru Technological University Hyderabad (JNTUH)
+STATUS: UGC Autonomous Institution
+
+================================================================================
+CHUNK NUMBER: 3
+CHUNK ID: 33f7ab84-8fb1-43da-9997-06eec7bbed36
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+ACCREDITATIONS AND RANKINGS:
+- NAAC 'A' Grade
+- NBA Accredited for 7 UG Programs (Tier 1)
+- AICTE Approved
+- Ranked AAAA by Careers360
+- Rated 4.5 out of 5 by Career Connect
+
+================================================================================
+CHUNK NUMBER: 4
+CHUNK ID: 29346e1f-c275-4af2-8f9e-4eb32cb39b3e
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+- Rated 4.5 out of 5 by Career Connect
+- NIRF ranked in 101-150 category multiple times
+- Received National Employability Award for 10 consecutive years
+
+================================================================================
+CHUNK NUMBER: 5
+CHUNK ID: e8940c13-e4ff-4f49-b6b7-12839b27f920
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+- Ranked among leading engineering colleges in Telangana and top private colleges in India
+
+================================================================================
+CHUNK NUMBER: 6
+CHUNK ID: 6ab8f786-2dbb-40eb-8408-7f8efe3c5ea1
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+RECENT ACHIEVEMENTS:
+- Published one patent per day in 2025
+- Institution Innovation Council (IIC) rated 4-star
+- Apple Lab established on campus
+- Hosted one of the world's largest hackathons
+
+================================================================================
+CHUNK NUMBER: 7
+CHUNK ID: dc288530-f327-47e9-a054-0be35c3c2f73
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+- Hosted one of the world's largest hackathons
+- CVR students performed exceptionally at Smart India Hackathon
+- Selected for NewGen IEDC
+
+================================================================================
+CHUNK NUMBER: 8
+CHUNK ID: 65c9de83-4266-44bd-b36a-df58a3f6a4ce
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+- Selected for NewGen IEDC
+- Dr. Sengathir (Professor, IT Department) recognized among world's top 2% scientists by Stanford University
+
+================================================================================
+CHUNK NUMBER: 9
+CHUNK ID: e9ddba14-8697-4307-818f-6b9cc991abab
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+PROGRAMS OFFERED:
+- B.Tech (12 specializations)
+- M.Tech (6 specializations)
+- Ph.D (2 research centres)
+- Minor Degree Programs (for B.Tech students from 3rd year onwards)
+
+================================================================================
+CHUNK NUMBER: 10
+CHUNK ID: 042f4bbd-dd24-4f27-9fe5-800ca5ce03d1
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+CAMPUS SIZE: 33-acre campus with more than 63,771 square meters of built-up area
+
+================================================================================
+CHUNK NUMBER: 11
+CHUNK ID: 7c63b71d-4405-4bcd-bee0-2527c9a11579
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+CONTACT:
+- Campus Phone: 08414 661601
+- Principal Email: principal@cvr.ac.in
+- Admissions Email: snreddy@cvr.ac.in
+- Placement Email: placement@cvr.ac.in
+- Director Email: director@cvr.ac.in
+
+================================================================================
+CHUNK NUMBER: 12
+CHUNK ID: 756f505a-31ba-4e86-a109-8fd8584e0699
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+- Director Email: director@cvr.ac.in
+- Dean Academics Email: dean.academics@cvr.ac.in
+
+================================================================================
+CHUNK NUMBER: 13
+CHUNK ID: 4803f43a-f026-4b2b-8735-9e112d684fd6
+METADATA: {'source': '01_college_overview.txt'}
+--------------------------------------------------------------------------------
+CITY OFFICE:
+#201 & 202, Ashoka Scintilla, Above Mebaz, Opposite Malabar Gold & Diamonds, Himayat Nagar, Hyderabad, Telangana - 500029
+City Office Phone: 09959834090, +91 84146 61602
+
+================================================================================
+CHUNK NUMBER: 14
+CHUNK ID: f4c47788-df11-4899-9552-d298089c1309
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+COLLEGE: CVR College of Engineering
+SECTION: Courses and Programs Offered (Academic Year 2025-26)
+
+--- B.TECH PROGRAMS ---
+
+================================================================================
+CHUNK NUMBER: 15
+CHUNK ID: 5fde7802-cdeb-4c44-b766-808879f5f40c
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Program: Civil Engineering | Intake: 60 seats
+Program: Computer Science and Business Systems (CSBS) | Intake: 60 seats
+Program: Computer Science and Engineering (CSE) | Intake: 660 seats
+
+================================================================================
+CHUNK NUMBER: 16
+CHUNK ID: 7eb9246c-28f2-4ea9-a77e-0ba57a437ba3
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Program: Computer Science and Engineering - Artificial Intelligence and Machine Learning (CSE AI&ML) | Intake: 240 seats
+
+================================================================================
+CHUNK NUMBER: 17
+CHUNK ID: 0178b8a1-4ef5-4ca6-af65-052ae5a218a4
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Program: Computer Science and Engineering - Data Science (CSE DS) | Intake: 240 seats
+Program: Computer Science and Engineering - Cyber Security (CSE CS) | Intake: 180 seats
+
+================================================================================
+CHUNK NUMBER: 18
+CHUNK ID: ba334eb7-7038-43ec-a1e5-0ed35475376c
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Program: Electronics and Communication Engineering (ECE) | Intake: 120 seats
+Program: Electronics Engineering - VLSI Design and Technology | Intake: 60 seats
+
+================================================================================
+CHUNK NUMBER: 19
+CHUNK ID: efa64426-d9d9-4872-a2f3-01ec4d565dbc
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Program: Electrical and Electronics Engineering (EEE) | Intake: 60 seats
+Program: Electronics and Instrumentation Engineering (EIE) | Intake: 60 seats
+
+================================================================================
+CHUNK NUMBER: 20
+CHUNK ID: 7d3c9d18-e41f-401c-a1fc-5d5793680430
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Program: Information Technology (IT) | Intake: 120 seats
+Program: Mechanical Engineering | Intake: 60 seats
+
+================================================================================
+CHUNK NUMBER: 21
+CHUNK ID: ca39c4c2-b645-46a6-8af0-aa1f28596472
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Total B.Tech Seats: approximately 1440 seats across all programs
+
+--- M.TECH PROGRAMS ---
+
+================================================================================
+CHUNK NUMBER: 22
+CHUNK ID: b5fa0d47-5f97-423d-8f42-7824b1d1efe7
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Program: Artificial Intelligence | Intake: 18 seats
+Program: Data Sciences | Intake: 18 seats
+Program: Electrical Power Engineering | Intake: 18 seats
+Program: Embedded Systems | Intake: 18 seats
+
+================================================================================
+CHUNK NUMBER: 23
+CHUNK ID: e082e56b-00e2-4599-90b1-07d364196ba1
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Program: Embedded Systems | Intake: 18 seats
+Program: Structural Engineering | Intake: 18 seats
+Program: VLSI Design | Intake: 18 seats
+
+================================================================================
+CHUNK NUMBER: 24
+CHUNK ID: 1fdd2a9f-b5a0-4197-99a8-1cbcadd6ee2a
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+--- Ph.D PROGRAMS ---
+
+Research Centre: Computer Science and Engineering (CSE)
+Research Centre: Electronics and Communication Engineering (ECE)
+
+--- MINOR DEGREE PROGRAMS ---
+
+================================================================================
+CHUNK NUMBER: 25
+CHUNK ID: 2e7f9dda-6d95-4df8-b337-4b5fd822db8f
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+--- MINOR DEGREE PROGRAMS ---
+
+Available Minor Specializations: AI and Machine Learning, Cyber Security, Data Science, Internet of Things (IoT)
+
+================================================================================
+CHUNK NUMBER: 26
+CHUNK ID: 843bed10-3b5d-4c27-9f74-15225b01cc8f
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Eligibility: B.Tech students from 3rd year onwards who have completed 160 credits in their major
+Additional Credits Required: 18 credits for Minor Degree
+
+================================================================================
+CHUNK NUMBER: 27
+CHUNK ID: 6930fcfd-28a9-46a6-9af8-11057f1c23a9
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Departments offering Minor Degrees and available combinations:
+- Civil Engineering: Minor in AI&ML, Cyber Security, Data Science, IoT
+
+================================================================================
+CHUNK NUMBER: 28
+CHUNK ID: fad70e39-b1a8-4b24-a849-d3d617690deb
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+- Electrical and Electronics Engineering: Minor in AI&ML, Cyber Security, Data Science, IoT
+- Electronics and Communication Engineering: Minor in AI&ML, Cyber Security, Data Science, IoT
+
+================================================================================
+CHUNK NUMBER: 29
+CHUNK ID: ee10baec-bce5-44ba-8a13-872388020013
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+- Electronics Engineering (VLSI): Minor in AI&ML, Cyber Security, Data Science, IoT
+- Electronics and Instrumentation Engineering: Minor in AI&ML, Cyber Security, Data Science, IoT
+
+================================================================================
+CHUNK NUMBER: 30
+CHUNK ID: e32d0e3e-5304-47de-b9c3-15c671eaee26
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+- Mechanical Engineering: Minor in AI&ML, Cyber Security, Data Science, IoT
+
+================================================================================
+CHUNK NUMBER: 31
+CHUNK ID: e41d9619-8a7c-44db-9ada-d42c8f560c7b
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+Note: Students already enrolled in AI&ML, Cyber Security, or Data Science majors can choose a different minor specialization.
+
+================================================================================
+CHUNK NUMBER: 32
+CHUNK ID: ee76aec2-788d-4552-95fd-e00d01cb91c2
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+--- NEW PROGRAMS (Recently Introduced) ---
+- Electronics Engineering (VLSI Design and Technology) - newly introduced
+- Information Technology - newly introduced
+
+================================================================================
+CHUNK NUMBER: 33
+CHUNK ID: e271b57d-37dc-4f94-a568-a075d2a13e41
+METADATA: {'source': '02_courses_and_programs.txt'}
+--------------------------------------------------------------------------------
+- Information Technology - newly introduced
+- M.Tech in Artificial Intelligence - newly introduced
+- M.Tech in Data Sciences - newly introduced
+
+================================================================================
+CHUNK NUMBER: 34
+CHUNK ID: 017e1234-44fe-4d3e-a857-85d12cd17e61
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+COLLEGE: CVR College of Engineering
+SECTION: Administration, Leadership, and Department Heads
+
+================================================================================
+CHUNK NUMBER: 35
+CHUNK ID: c7e72833-c553-416f-88e2-a603d6d8c2c3
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+--- DIRECTOR ---
+Name: Prof. K. Rama Sastri
+Qualifications: B.E., M.E., Ph.D. (IIT Madras)
+Email: director@cvr.ac.in
+
+================================================================================
+CHUNK NUMBER: 36
+CHUNK ID: 48972976-f886-4caa-b382-effeaaa98940
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Email: director@cvr.ac.in
+Background: Former Rector of JNTU until July 2002. Held positions of Professor, HOD, Vice Principal, Principal, Director, and Registrar at JNTU.
+
+================================================================================
+CHUNK NUMBER: 37
+CHUNK ID: ba93b2ff-4075-4a65-a867-9baff2b149d1
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Published: 25+ research papers in national and international journals and conferences
+Guided: 30+ M.Tech projects
+
+================================================================================
+CHUNK NUMBER: 38
+CHUNK ID: 9226ad83-b392-4312-a608-35ad0e8be7be
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Guided: 30+ M.Tech projects
+Award: Andhra Pradesh State Government Best Teacher Award (University Teacher Category, 1994)
+Joined CVR: 2002 as Principal; appointed Director in 2008
+
+================================================================================
+CHUNK NUMBER: 39
+CHUNK ID: 786d5ab2-845a-4ef0-87da-4b38d8d48b47
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+--- PRINCIPAL ---
+Name: Dr. K. Ramamohan Reddy
+Designation: Professor of Civil Engineering and Principal
+Email: principal@cvr.ac.in
+Qualifications:
+
+================================================================================
+CHUNK NUMBER: 40
+CHUNK ID: 22dcb899-88db-4440-8ddc-ec0604955dd6
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Email: principal@cvr.ac.in
+Qualifications:
+  - B.Tech in Civil Engineering, Sri Venkateswara University
+  - M.Tech in Water Resources Engineering, JNTUH
+
+================================================================================
+CHUNK NUMBER: 41
+CHUNK ID: 8184ce79-0a6a-4206-a85e-b6f7899190b1
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+- M.Tech in Water Resources Engineering, JNTUH
+  - Ph.D. in Water Resources Engineering, JNTUH
+At CVR: Principal since 2022
+
+================================================================================
+CHUNK NUMBER: 42
+CHUNK ID: dcb1c731-df1c-49ed-99f5-9a3ef3ebf9dd
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+At CVR: Principal since 2022
+Previous Roles: Professor, Associate Professor, Assistant Professor at JNTUH; Lecturer at G. Pulla Reddy Engineering College
+
+================================================================================
+CHUNK NUMBER: 43
+CHUNK ID: 52df08d8-447b-41bb-9af0-cab1744a5dc5
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Administrative Experience: OSD to Vice Chancellor JNTUH, Director of Academic Audit Cell JNTUH, Training and Placement Officer JNTUH, Controller of Examinations JNTUH
+
+================================================================================
+CHUNK NUMBER: 44
+CHUNK ID: a57f11af-d4d1-44fa-95fb-41d83d5be833
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Research: 43 conference papers, 40 journal publications, guided 6 PhD scholars and 57 M.Tech students
+Memberships: ISTE (Indian Society for Technical Education), Indian Association of Hydrologists
+
+================================================================================
+CHUNK NUMBER: 45
+CHUNK ID: 8002853c-c6ec-4645-8924-f0b94d05ae84
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+--- DEAN ACADEMICS ---
+Name: Dr. Nayanathara K. Sattiraju
+Email: dean.academics@cvr.ac.in
+Qualifications: B.E. (ECE), M.E. (Osmania University), Ph.D. (NIT Warangal)
+
+================================================================================
+CHUNK NUMBER: 46
+CHUNK ID: 655aaeae-cf9f-423c-9d72-e2be98d73334
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Roles at CVR: Professor and Head ECE, Principal (2014-2022), Dean Academics (current)
+Previous: Principal of SKTRM College of Engineering for 10 years
+Award: CMC Gold Medal in M.E.
+
+================================================================================
+CHUNK NUMBER: 47
+CHUNK ID: c7941907-42f4-46b8-a14a-b86174b869c3
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Award: CMC Gold Medal in M.E.
+Publications: National and international journals including IEEE
+Membership: Senior Member of IEEE; served on committees of IETE, JNTUH, and various universities
+
+================================================================================
+CHUNK NUMBER: 48
+CHUNK ID: b1852a81-3244-4010-83bb-717de85b4f1b
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Research Areas: Electromagnetics, Antennas, Microwave Devices and Circuits
+
+================================================================================
+CHUNK NUMBER: 49
+CHUNK ID: 77d2b2e9-d20f-467d-80df-2db409f9abed
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+--- VICE PRINCIPAL ---
+Name: Prof. L. C. Siva Reddy
+Role: Vice Principal and Vice Chairperson of Academic Committee
+
+--- DEPARTMENT HEADS ---
+
+================================================================================
+CHUNK NUMBER: 50
+CHUNK ID: 5a7a3929-ddf9-4812-b482-35718f3572c2
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+--- DEPARTMENT HEADS ---
+
+Department: Civil Engineering
+Head: Dr. B. Naga Malleswara Rao
+
+Department: Computer Science and Engineering (CSE)
+Head: Dr. A. Vani Vathsala
+
+================================================================================
+CHUNK NUMBER: 51
+CHUNK ID: 72294577-c41b-4d63-8dee-286cefe7cbe1
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Department: CSE - Artificial Intelligence and Machine Learning (AI & ML)
+Head: Dr. R. Usha Rani
+
+Department: CSE - Data Science (DS)
+Head: Dr. S. V. Suryanarayana
+
+================================================================================
+CHUNK NUMBER: 52
+CHUNK ID: ef6250e4-cf65-4dbe-9101-a2c101eea9b9
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Department: CSE - Cyber Security (CS)
+Head: Dr. Sunitha Maddhi
+
+Department: Electronics and Communication Engineering (ECE)
+Head: Dr. P. Srinivasa Rao
+
+================================================================================
+CHUNK NUMBER: 53
+CHUNK ID: b275cfa3-ca15-4dd4-b64b-5761377be69f
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Department: Electrical and Electronics Engineering (EEE)
+Head: Dr. G. Sree Lakshmi
+
+Department: Electronics and Instrumentation Engineering (EIE)
+Head: Dr. S. Harivardhagini
+
+================================================================================
+CHUNK NUMBER: 54
+CHUNK ID: 33115d77-e2e1-4bc6-8b30-61acb884398e
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Department: Information Technology (IT)
+Head: Dr. Bipin Bihari Jaya Singh
+
+Department: Mechanical Engineering
+Head: Dr. M. Venkata Ramana
+
+================================================================================
+CHUNK NUMBER: 55
+CHUNK ID: fe256f3d-e277-4526-91bb-3adbd2b7dd13
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Department: Humanities and Sciences
+Head: Dr. G. Bikshamaiah
+
+================================================================================
+CHUNK NUMBER: 56
+CHUNK ID: 96b2251c-d0f8-4c24-b0ee-1b13956f34c1
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+--- ACADEMIC COUNCIL ---
+Chairperson: Dr. K. Ramamohan Reddy (Principal)
+
+================================================================================
+CHUNK NUMBER: 57
+CHUNK ID: b43293c3-90d5-423a-8761-b12a18e1508c
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Members include: JNTUH Nominees, University Representatives, Industry Experts, Department Heads, Deans, Faculty Representatives, Controller of Examinations, Academic Administrators
+
+================================================================================
+CHUNK NUMBER: 58
+CHUNK ID: 07e3109c-9e6e-4e4f-b607-df2c9ac1049c
+METADATA: {'source': '03_administration_and_faculty_heads.txt'}
+--------------------------------------------------------------------------------
+Responsibilities: Academic planning, curriculum development, quality assurance, academic governance
+
+================================================================================
+CHUNK NUMBER: 59
+CHUNK ID: ca1f8383-62d3-42ef-a084-0882cdb07d2b
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+COLLEGE: CVR College of Engineering
+SECTION: Infrastructure and Facilities
+
+================================================================================
+CHUNK NUMBER: 60
+CHUNK ID: d8e4024e-fc7d-4c4d-9071-000ade176933
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+--- CAMPUS ---
+Total Area: 33 acres
+Built-up Area: More than 63,771 square meters
+Classrooms: 95 spacious classrooms
+Laboratories: 120 laboratories
+
+================================================================================
+CHUNK NUMBER: 61
+CHUNK ID: 6845a913-e3a6-4f1e-ac9b-ed87e061f12d
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+Laboratories: 120 laboratories
+Projectors: LCD projectors in all classrooms and laboratories
+Conference Rooms: Air-conditioned conference rooms
+
+================================================================================
+CHUNK NUMBER: 62
+CHUNK ID: e80d6117-bf14-4c11-813a-c77ed8d2e2c1
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+Power Backup: Continuous generator backup exceeding 500 kVA; UPS support for all labs
+Campus-wide Wi-Fi: Yes
+
+================================================================================
+CHUNK NUMBER: 63
+CHUNK ID: 617621d7-d385-478b-8963-0fc632a87869
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+--- AUDITORIUM ---
+Seating Capacity: 1500
+Air Conditioned: Yes
+Wi-Fi Enabled: Yes
+Projectors: Four high-powered LCD projectors
+
+================================================================================
+CHUNK NUMBER: 64
+CHUNK ID: 3ca70cd7-05b6-44fc-827a-3f99ebc94677
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+--- LIBRARY ---
+Building: Dedicated three-storied building
+Total Area: 1460 square meters
+Total Books: 87,582
+Reference Titles: 17,046
+Journals: 191
+Digital PCs: 30 multimedia PCs
+
+================================================================================
+CHUNK NUMBER: 65
+CHUNK ID: 9615f309-eda6-4591-9764-897d665d44f4
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+Journals: 191
+Digital PCs: 30 multimedia PCs
+Digital Library Access: IEEE Digital Library, ASME, ASCE, DELNET, IESTC, KNIMBUS, NDLI, NPTEL
+
+================================================================================
+CHUNK NUMBER: 66
+CHUNK ID: 9b0a2252-13a6-4f53-9755-a1bcb53766ec
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+Additional Resources: Newspapers, magazines, biographies, rare books, general knowledge books
+Library Timings: College bus facility available up to 6:00 PM on working days
+
+================================================================================
+CHUNK NUMBER: 67
+CHUNK ID: 0ad80c42-0d6f-4ec1-b1d2-1a18452b0d05
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+Library Staff:
+- Professor In-Charge: Dr. Lalithendra Kurra
+- Librarian: Mrs. G. Bindu
+- Deputy Librarians: Mr. A. Hanumanth Reddy, Mr. T. Bakkaiah, Mrs. P. Aruna
+
+================================================================================
+CHUNK NUMBER: 68
+CHUNK ID: c250f244-f6c2-445f-8270-fba2e75c4a19
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+- Assistant Librarian: Mrs. P. Pavani
+- Senior Library Assistants: Mr. G. Ravinder Reddy, Mr. M. Ravi Kiran Reddy, Mr. G. Purushotham Reddy
+
+================================================================================
+CHUNK NUMBER: 69
+CHUNK ID: f46f6b62-1c68-42ac-a369-e819a4a9782d
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+--- SPORTS FACILITIES ---
+Outdoor Sports:
+- Volleyball Courts: 2
+- Basketball Court: 1
+- Throwball Court: 1
+- Badminton Court: 1
+- Cricket Ground with Floodlights: 1
+- Football Ground: 1
+
+================================================================================
+CHUNK NUMBER: 70
+CHUNK ID: 90497249-37a4-4594-890f-16be9dbed400
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+Indoor Sports:
+- Table Tennis, Chess, Billiards, Gymnasium, Carrom
+
+Support: High-quality sports equipment, two full-time coaches
+Bus facility available until 6:30 PM on working days for sports
+
+================================================================================
+CHUNK NUMBER: 71
+CHUNK ID: 60a20fa9-dca2-44ed-87b7-b6b1535c793b
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+--- COMPUTING INFRASTRUCTURE ---
+Computer Labs: 35 state-of-the-art labs
+Servers: Lenovo Servers, Dell Servers, Apple Systems
+Internet Speed: Approximately 3 Gbps
+Network: Campus-wide Wi-Fi
+
+================================================================================
+CHUNK NUMBER: 72
+CHUNK ID: 1b85aad1-07fa-4f34-b366-a8e6c74d4982
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+Network: Campus-wide Wi-Fi
+Other: Hosts online recruitment exams, hosted Smart India Hackathon, high-end laptops provided to professors
+
+================================================================================
+CHUNK NUMBER: 73
+CHUNK ID: fa894859-9846-4b28-8468-d1302b6469db
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+--- STUDENT CENTRE ---
+Building: Independent four-storied building
+Facilities:
+- Canteen
+- Gymnasium
+- Indoor Sports Facilities
+- Medical Centre / Health Centre
+- Placement Office
+
+================================================================================
+CHUNK NUMBER: 74
+CHUNK ID: 85395a55-17da-4a17-96a0-3552535c0cd0
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+--- HOSTEL FACILITIES ---
+Hostels: Two Boys Hostels, Two Girls Hostels
+Total Capacity: 1250 students (2025-26)
+
+================================================================================
+CHUNK NUMBER: 75
+CHUNK ID: bc1b0a99-3233-4322-aabf-76f73b8824ea
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+Hostel Fees (2025-26):
+- Air Conditioned Room: Rs. 1,60,000 per year
+- Non-Air Conditioned Room: Rs. 1,35,000 per year
+- Refundable Caution Deposit: Rs. 10,000
+
+================================================================================
+CHUNK NUMBER: 76
+CHUNK ID: 824b6ae5-3aa9-412b-b7d7-d33881ae30f3
+METADATA: {'source': '04_infrastructure_and_facilities.txt'}
+--------------------------------------------------------------------------------
+--- HEALTH CENTRE ---
+Location: On campus (inside Student Centre)
+Service: Medical support and healthcare services for students
+
+================================================================================
+CHUNK NUMBER: 77
+CHUNK ID: 539eac98-b49a-44fb-957c-9160659fc164
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+COLLEGE: CVR College of Engineering
+SECTION: Placement Statistics and Recruiters
+
+================================================================================
+CHUNK NUMBER: 78
+CHUNK ID: c1feae8d-113d-43f7-ae39-a8b214871758
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+PLACEMENT SUPPORT:
+The Centre for Student Services and Placement provides:
+- Placement training, coding preparation, aptitude training
+- Mock interviews, soft skills development
+
+================================================================================
+CHUNK NUMBER: 79
+CHUNK ID: e9802904-8cbb-4aff-a298-f849ae54638d
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+- Mock interviews, soft skills development
+- Industry interaction sessions, internship opportunities
+- Career guidance programs
+
+================================================================================
+CHUNK NUMBER: 80
+CHUNK ID: d514146e-526e-4e77-9685-425b5b961c3f
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+--- PLACEMENTS 2025-26 ---
+Total Placements: 1251+
+Companies Visited: 90+
+Highest Package: Rs. 55 LPA (Google)
+Offers Above Rs. 6 LPA: 375+
+High Salary Offers: 175+
+
+================================================================================
+CHUNK NUMBER: 81
+CHUNK ID: 267c1c37-6104-43d8-9ebe-ec8bd77d5c9f
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Packages 2025-26:
+- Google: Rs. 55 LPA
+- ServiceNow: Rs. 46.32 LPA
+- Amazon Future Engineer: Rs. 42 LPA
+- Commvault: Rs. 32.99 LPA
+- Trilogy Innovations: Rs. 32 LPA
+
+================================================================================
+CHUNK NUMBER: 82
+CHUNK ID: 70569137-2a09-4be7-aa7a-222791ca6ec3
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Recruiters 2025-26: Google, Amazon, ServiceNow, Commvault, JP Morgan, Oracle, Walmart, Infosys, TCS, Accenture, Cognizant, Deloitte, PwC
+
+================================================================================
+CHUNK NUMBER: 83
+CHUNK ID: cc5d3c65-3294-4634-9c84-4541f3ce27b6
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+--- PLACEMENTS 2024-25 ---
+Total Placements: 972+
+Companies Visited: 90+
+Highest Package: Rs. 72 LPA (Ethereum Foundation - international offer)
+Offers Above Rs. 6 LPA: 250+
+High Salary Offers: 150+
+
+================================================================================
+CHUNK NUMBER: 84
+CHUNK ID: 9e5fc7d8-b7ea-4ba4-b065-4ca87e48ce94
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Packages 2024-25:
+- Ethereum Foundation: Rs. 72 LPA
+- Amazon: Rs. 45.64 LPA
+- PayPal: Rs. 34 LPA
+- Aerius Labs: Rs. 34 LPA
+- Commvault: Rs. 32.99 LPA
+
+================================================================================
+CHUNK NUMBER: 85
+CHUNK ID: 2b29da01-5940-408a-a6f6-e6693e88c2fa
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Recruiters 2024-25: Ethereum Foundation, Amazon, PayPal, Goldman Sachs, Oracle, HSBC, Infosys, OpenText, Capgemini, Deloitte
+
+================================================================================
+CHUNK NUMBER: 86
+CHUNK ID: e8602318-6da2-497e-be86-5a49d023a064
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+--- PLACEMENTS 2023-24 ---
+Total Placements: 906+
+Companies Visited: 75+
+Highest Package: Rs. 33 LPA (Commvault)
+Offers Above Rs. 6 LPA: 225+
+High Salary Offers: 100+
+
+================================================================================
+CHUNK NUMBER: 87
+CHUNK ID: f9e706d9-cd22-4441-afc8-c7e086a7ce99
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Packages 2023-24:
+- Commvault: Rs. 32.99 LPA
+- Oracle: Rs. 19.18 LPA
+- Cadence: Rs. 17.30 LPA
+- GAP: Rs. 11 LPA
+- FactSet: Rs. 10.08 LPA
+
+================================================================================
+CHUNK NUMBER: 88
+CHUNK ID: ce37f061-8945-4734-b6b9-375f30650099
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Recruiters 2023-24: Commvault, Oracle, Cadence, GAP, FactSet, Infosys, Verisk, SAP, TCS, Accenture
+
+================================================================================
+CHUNK NUMBER: 89
+CHUNK ID: 04635cd8-8a6b-4264-955b-798ab8bf662b
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+--- PLACEMENTS 2022-23 ---
+Total Placements: 1503+
+Companies Visited: 100+
+Highest Package: Rs. 57.5 LPA (Deutsche Bank - international offer)
+Offers Above Rs. 6 LPA: 300+
+
+================================================================================
+CHUNK NUMBER: 90
+CHUNK ID: 57b4e6d8-71c5-444c-8b8b-4f6490e47f36
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Offers Above Rs. 6 LPA: 300+
+Offers Above Rs. 10 LPA: 100+
+
+================================================================================
+CHUNK NUMBER: 91
+CHUNK ID: ec4e0931-d537-4956-87b5-3ab1d41c7e85
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Packages 2022-23:
+- Deutsche Bank: International Offer
+- Amazon: Rs. 44 LPA
+- Commvault: Rs. 29 LPA
+- Silicon Labs: Rs. 23.25 LPA
+- Oracle: Rs. 18.26 LPA
+
+================================================================================
+CHUNK NUMBER: 92
+CHUNK ID: 4f23b989-63c3-4ac4-b3dd-fc154d642b7e
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Recruiters 2022-23: Deutsche Bank, Amazon, Oracle, Cadence, IBM, Deloitte, SAP Labs, TCS, Infosys, Cognizant
+
+================================================================================
+CHUNK NUMBER: 93
+CHUNK ID: 41caa493-d3a7-433b-94f7-43812c20934c
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+--- PLACEMENTS 2021-22 ---
+Total Placements: 2106+ (First batch to exceed 2000 placements)
+Companies Visited: 125+
+Highest Package: Rs. 47 LPA (Microsoft)
+Offers Above Rs. 10 LPA: 75+
+
+================================================================================
+CHUNK NUMBER: 94
+CHUNK ID: c0446454-1d55-4506-9629-54ba0c48fd8a
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Offers Above Rs. 10 LPA: 75+
+Placement Percentage: Nearly 100%
+
+================================================================================
+CHUNK NUMBER: 95
+CHUNK ID: 66679ed1-368a-4280-994e-b80a9d0e58db
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Packages 2021-22:
+- Microsoft: Rs. 47 LPA
+- Amazon: Rs. 44.15 LPA
+- Amazon WOW: Rs. 30.50 LPA
+- Commvault: Rs. 29.79 LPA
+- Upstox: Rs. 28 LPA
+
+================================================================================
+CHUNK NUMBER: 96
+CHUNK ID: 939d69fb-dc57-41b1-992f-21c548a2a44e
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Top Recruiters 2021-22: Microsoft, Amazon, Morgan Stanley, Cisco, Oracle, Deloitte, Accenture, TCS, Infosys, Cognizant
+
+================================================================================
+CHUNK NUMBER: 97
+CHUNK ID: 4e2a1474-ccf2-4a89-9d0c-eb5d28970bb5
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+--- ALL-TIME MAJOR RECRUITERS ---
+Technology: Google, Microsoft, Amazon, Oracle, SAP, IBM, Infosys, TCS, Cognizant, Accenture, Capgemini, HCL, ServiceNow
+
+================================================================================
+CHUNK NUMBER: 98
+CHUNK ID: 6b2a9746-06f6-4596-88ea-848f23785a97
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Product Companies: Commvault, Cadence, FactSet, PayPal, Walmart, Meesho, OpenText, Broadridge
+Financial: JP Morgan, Goldman Sachs, HSBC, Deutsche Bank, Morgan Stanley, DBS
+
+================================================================================
+CHUNK NUMBER: 99
+CHUNK ID: 0c0bc15b-21c5-4ad4-862e-2d280269d586
+METADATA: {'source': '05_placements.txt'}
+--------------------------------------------------------------------------------
+Consulting and Analytics: Deloitte, PwC, Verisk, MAQ Software, Modak Analytics
+
+================================================================================
+CHUNK NUMBER: 100
+CHUNK ID: 36e7e893-c526-415b-a217-4dbb620f708b
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+COLLEGE: CVR College of Engineering
+SECTION: Contact Information and Transportation
+
+================================================================================
+CHUNK NUMBER: 101
+CHUNK ID: 7d3796cd-a4af-48d6-b03b-6b8c9afa3aff
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+--- CAMPUS ADDRESS ---
+CVR College of Engineering
+Vastunagar, Mangalpalli Village
+Ibrahimpatnam Mandal, Ranga Reddy District
+Telangana - 501510
+Phone: 08414 661601
+EAMCET Code: CVRH
+
+================================================================================
+CHUNK NUMBER: 102
+CHUNK ID: 19e31ccd-5781-41a0-9acd-967b3e2d41c8
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+--- CITY OFFICE ADDRESS ---
+#201 & 202, Ashoka Scintilla
+Above Mebaz, Opposite Malabar Gold & Diamonds
+Himayat Nagar, Hyderabad, Telangana - 500029
+City Office Phone: 09959834090
+
+================================================================================
+CHUNK NUMBER: 103
+CHUNK ID: 80e29ce3-35f4-4241-8a4b-88bec356034d
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+City Office Phone: 09959834090
+Landline: +91 84146 61602, 08414 661601
+
+================================================================================
+CHUNK NUMBER: 104
+CHUNK ID: 3413276a-b927-45da-869b-443f42d67db7
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+--- EMAIL CONTACTS ---
+General / Principal Enquiries: principal@cvr.ac.in
+Admissions: snreddy@cvr.ac.in
+Placement Enquiries: placement@cvr.ac.in
+Website Queries: web@cvr.ac.in
+
+================================================================================
+CHUNK NUMBER: 105
+CHUNK ID: 08c3c1a4-a011-4812-9a09-87dac8a6af97
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+Website Queries: web@cvr.ac.in
+Director: director@cvr.ac.in
+Dean Academics: dean.academics@cvr.ac.in
+
+================================================================================
+CHUNK NUMBER: 106
+CHUNK ID: 5aa4b028-a858-4842-ac09-2aa258a57acc
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+--- TRANSPORTATION ---
+CVR College operates 50+ bus routes covering all major areas of Hyderabad and Secunderabad.
+Buses operate on all working days with daily pickup and drop facilities.
+
+================================================================================
+CHUNK NUMBER: 107
+CHUNK ID: d47846e1-205e-4516-b48e-ff7c48c099b4
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+Transportation In-Charge: Mr. Y. Krishna
+Contact: 9849028147, 8523028147
+
+================================================================================
+CHUNK NUMBER: 108
+CHUNK ID: f06cf132-87c6-464c-b5c3-1c40de691f8d
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+Areas Covered:
+
+================================================================================
+CHUNK NUMBER: 109
+CHUNK ID: f530fbab-04f3-49f6-aa01-f0c858cddfd9
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+North Hyderabad: ECIL, AS Rao Nagar, Kapra, Dammaiguda, Malkajgiri, Tarnaka, Habsiguda
+Central Hyderabad: Himayat Nagar, Narayanguda, Kachiguda, RTC X Roads, Vidyanagar, Amberpet, Nallakunta
+
+================================================================================
+CHUNK NUMBER: 110
+CHUNK ID: caed1f50-e74f-4052-aacb-86aff4eb0166
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+West Hyderabad: Kukatpally, Miyapur, Nizampet, Gachibowli, Kondapur, Mehdipatnam, Film Nagar, Jubilee Hills
+South Hyderabad: Santosh Nagar, Chandrayangutta, Falaknuma, Balapur, Badangpet
+
+================================================================================
+CHUNK NUMBER: 111
+CHUNK ID: 319defd0-73f0-4157-9792-427411b4fac2
+METADATA: {'source': '06_contact_and_transport.txt'}
+--------------------------------------------------------------------------------
+East Hyderabad: Uppal, Nagole, Ramanthapur, LB Nagar, Hayathnagar, Vanasthalipuram, Chengicherla
+Nearby Areas: Ibrahimpatnam, Adibatla, Tukkuguda, Bongloor, Yamjal, Nadargul
+
+================================================================================
+CHUNK NUMBER: 112
+CHUNK ID: 2bbf1f0b-4367-42d8-b448-19e380e6aa5a
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+COLLEGE: CVR College of Engineering
+DEPARTMENT: Computer Science and Engineering (CSE)
+HEAD OF DEPARTMENT: Dr. A. Vani Vathsala
+
+================================================================================
+CHUNK NUMBER: 113
+CHUNK ID: 65e7ef69-252c-4612-96ce-f6ef633fd6cb
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+Note: CSE is the largest department at CVR with an intake of 660 seats. The department is NBA accredited (Tier 1) and has a Ph.D research centre. The following faculty profiles are based on available
+
+================================================================================
+CHUNK NUMBER: 114
+CHUNK ID: e713ab3a-d53f-4049-a826-49dc3516d73a
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+following faculty profiles are based on available information from official college sources.
+
+================================================================================
+CHUNK NUMBER: 115
+CHUNK ID: 14eeefbb-67b2-44f0-ba60-132a6c050453
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+--- DEPARTMENT OVERVIEW ---
+The CSE department at CVR College of Engineering offers:
+- B.Tech in Computer Science and Engineering (660 seats)
+- Minor Degree options for other B.Tech students
+
+================================================================================
+CHUNK NUMBER: 116
+CHUNK ID: f9ca66a6-fbee-4b2f-8466-4bfd07fe0118
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+- Minor Degree options for other B.Tech students
+- Ph.D research centre
+- Strong industry connections with companies like Google, Microsoft, Amazon, TCS, Infosys
+
+================================================================================
+CHUNK NUMBER: 117
+CHUNK ID: 3dc1a244-9491-4430-883f-f0faa14b7e85
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+Key Highlights:
+- Well-equipped computer laboratories (part of 35 labs campus-wide)
+- 3 Gbps internet connectivity
+- Apple Lab on campus
+- Hosted Smart India Hackathon
+
+================================================================================
+CHUNK NUMBER: 118
+CHUNK ID: 9181715d-fea5-4611-9de6-dc813cb0cb43
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+- Hosted Smart India Hackathon
+- Hosts online recruitment examinations
+- Faculty recognized globally (Dr. Sengathir among world's top 2% scientists per Stanford)
+
+================================================================================
+CHUNK NUMBER: 119
+CHUNK ID: cd9f3e29-fe7d-46a4-876b-62596f6c1780
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+NBA Accreditation: Yes (Tier 1)
+Research Centre: Yes (Ph.D in CSE)
+
+================================================================================
+CHUNK NUMBER: 120
+CHUNK ID: 12d83900-be7e-4a4a-9183-e85b34e24643
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+--- RELATED DEPARTMENTS ---
+CSE - Artificial Intelligence and Machine Learning (AI&ML): Head - Dr. R. Usha Rani | Intake: 240 seats
+
+================================================================================
+CHUNK NUMBER: 121
+CHUNK ID: dd4338da-f466-4f42-8e75-ae66a3949f72
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+CSE - Data Science (DS): Head - Dr. S. V. Suryanarayana | Intake: 240 seats
+CSE - Cyber Security (CS): Head - Dr. Sunitha Maddhi | Intake: 180 seats
+
+================================================================================
+CHUNK NUMBER: 122
+CHUNK ID: 2afc2260-7d79-44fe-9252-e729ec86e8fb
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+CSBS (Computer Science and Business Systems): Intake: 60 seats
+
+================================================================================
+CHUNK NUMBER: 123
+CHUNK ID: ac2d26ff-7e85-4fa1-bd99-02250aee11a8
+METADATA: {'source': '07_faculty_cse.txt'}
+--------------------------------------------------------------------------------
+--- NOTABLE FACULTY ---
+Dr. Sengathir - Professor, IT Department - Recognized among world's top 2% scientists by Stanford University (2024-25)
+
+================================================================================
+CHUNK NUMBER: 124
+CHUNK ID: df60e023-5a48-4c32-a129-627ebe78fc71
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+COLLEGE: CVR College of Engineering
+SECTION: Frequently Asked Questions (FAQ)
+
+================================================================================
+CHUNK NUMBER: 125
+CHUNK ID: c045cd1a-a8f4-4b04-8f1c-748f9a50f938
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What is CVR College of Engineering?
+
+================================================================================
+CHUNK NUMBER: 126
+CHUNK ID: b35a740c-415b-4bbf-bd64-efe1912ed019
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: CVR College of Engineering is a leading private engineering college in Telangana, India. It is NAAC 'A' Grade accredited, NBA accredited for 7 programs, UGC Autonomous, and AICTE approved. It is
+
+================================================================================
+CHUNK NUMBER: 127
+CHUNK ID: 095a0d30-5f79-4f66-817a-ad4606c49d9d
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+UGC Autonomous, and AICTE approved. It is located in Vastunagar, Mangalpalli Village, Ibrahimpatnam, Ranga Reddy District, Telangana - 501510. EAMCET code is CVRH.
+
+================================================================================
+CHUNK NUMBER: 128
+CHUNK ID: c65c3ef6-c549-4d6f-97ce-844438eb980e
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What is the EAMCET code for CVR College?
+A: The EAMCET code for CVR College of Engineering is CVRH.
+
+================================================================================
+CHUNK NUMBER: 129
+CHUNK ID: 634a7560-32e2-4df8-a4d1-57277cb4b36e
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What B.Tech programs does CVR offer?
+
+================================================================================
+CHUNK NUMBER: 130
+CHUNK ID: 9e91a90d-e97b-40ce-9beb-de8a7a6a2ccd
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: CVR offers 12 B.Tech programs: Civil Engineering (60 seats), CSBS (60 seats), CSE (660 seats), CSE AI&ML (240 seats), CSE Data Science (240 seats), CSE Cyber Security (180 seats), ECE (120 seats),
+
+================================================================================
+CHUNK NUMBER: 131
+CHUNK ID: 8ccf5373-e345-46c1-a5e8-bc59e6b41784
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+CSE Cyber Security (180 seats), ECE (120 seats), Electronics VLSI (60 seats), EEE (60 seats), EIE (60 seats), IT (120 seats), and Mechanical Engineering (60 seats).
+
+================================================================================
+CHUNK NUMBER: 132
+CHUNK ID: 79053e2f-deca-45d0-b6be-ab6455216a38
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What M.Tech programs does CVR offer?
+
+================================================================================
+CHUNK NUMBER: 133
+CHUNK ID: bfdff13c-77f0-4e7a-a16a-c289bf0f2158
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: CVR offers 6 M.Tech programs: Artificial Intelligence (18 seats), Data Sciences (18 seats), Electrical Power Engineering (18 seats), Embedded Systems (18 seats), Structural Engineering (18 seats),
+
+================================================================================
+CHUNK NUMBER: 134
+CHUNK ID: 8e205701-2812-4e97-8ffe-039b1ac909d5
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+(18 seats), Structural Engineering (18 seats), and VLSI Design (18 seats).
+
+================================================================================
+CHUNK NUMBER: 135
+CHUNK ID: c968c345-0fd2-48b5-8993-d7a679d269cf
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Does CVR offer Ph.D programs?
+A: Yes. CVR has Ph.D research centres in Computer Science and Engineering (CSE) and Electronics and Communication Engineering (ECE).
+
+================================================================================
+CHUNK NUMBER: 136
+CHUNK ID: 8abb7b68-5840-417e-a4b2-2cf3a470e715
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What is the highest placement package at CVR?
+
+================================================================================
+CHUNK NUMBER: 137
+CHUNK ID: 2bf40450-d587-4d65-b3c2-40b29ae5cf70
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: The highest package offered was Rs. 72 LPA by Ethereum Foundation in 2024-25. Other notable packages include Rs. 55 LPA by Google (2025-26), Rs. 57.5 LPA by Deutsche Bank (2022-23), and Rs. 47 LPA
+
+================================================================================
+CHUNK NUMBER: 138
+CHUNK ID: 51aaf6fd-269c-435a-be0d-626c0c4eaafa
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+LPA by Deutsche Bank (2022-23), and Rs. 47 LPA by Microsoft (2021-22).
+
+================================================================================
+CHUNK NUMBER: 139
+CHUNK ID: bc4ec6d5-f99a-4e13-9286-dc15b8cfeff3
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: How many students get placed from CVR each year?
+
+================================================================================
+CHUNK NUMBER: 140
+CHUNK ID: 02857dbd-50f0-4aac-82cb-a1f462f7fc3a
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: Placements vary by year. In 2021-22, over 2106 students were placed (nearly 100%). In 2022-23, 1503+ were placed. In 2025-26, 1251+ students were placed with 90+ companies visiting campus.
+
+================================================================================
+CHUNK NUMBER: 141
+CHUNK ID: 229c09f6-03bc-4649-af53-63113d144764
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Which companies recruit from CVR?
+
+================================================================================
+CHUNK NUMBER: 142
+CHUNK ID: 496465e1-d1c6-4fb7-ae40-b726c099a359
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: Major recruiters include Google, Microsoft, Amazon, TCS, Infosys, Cognizant, Accenture, Oracle, ServiceNow, Commvault, JP Morgan, Goldman Sachs, Deloitte, PwC, Cadence, PayPal, Walmart, IBM, SAP,
+
+================================================================================
+CHUNK NUMBER: 143
+CHUNK ID: 2cb9c6fa-430a-447e-8a74-821d7f5691ae
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+PwC, Cadence, PayPal, Walmart, IBM, SAP, and many more.
+
+================================================================================
+CHUNK NUMBER: 144
+CHUNK ID: f3d9551b-b342-43ff-8aff-a784e7567696
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Is CVR accredited by NBA?
+A: Yes, CVR is NBA accredited for 7 UG programs (Tier 1).
+
+Q: What is CVR's NAAC grade?
+A: CVR College of Engineering holds NAAC 'A' Grade.
+
+================================================================================
+CHUNK NUMBER: 145
+CHUNK ID: 4ff21aed-153b-4b24-80fd-fa98508f8d0b
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Who is the Principal of CVR College?
+A: Dr. K. Ramamohan Reddy is the current Principal (since 2022). He is a Professor of Civil Engineering with a Ph.D from JNTUH.
+
+================================================================================
+CHUNK NUMBER: 146
+CHUNK ID: 3b1a4f35-2a2a-4eb7-9d26-3f2910aa8411
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Who is the Director of CVR College?
+A: Prof. K. Rama Sastri is the Director of CVR College of Engineering since 2008.
+
+================================================================================
+CHUNK NUMBER: 147
+CHUNK ID: 46a623d6-e8f3-4a64-b61a-96c2adb7e616
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Who is the Dean Academics?
+A: Dr. Nayanathara K. Sattiraju is the Dean Academics. She was previously Principal of CVR from 2014 to 2022.
+
+================================================================================
+CHUNK NUMBER: 148
+CHUNK ID: 2e855407-0f85-4aa0-8408-1335c078fd08
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Where is CVR's city office?
+A: #201 & 202, Ashoka Scintilla, Above Mebaz, Opposite Malabar Gold & Diamonds, Himayat Nagar, Hyderabad - 500029. Phone: 09959834090.
+
+================================================================================
+CHUNK NUMBER: 149
+CHUNK ID: 699cf663-2a9c-4cd6-ac91-68d74cc50e6e
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Does CVR have hostel facilities?
+
+================================================================================
+CHUNK NUMBER: 150
+CHUNK ID: 8b3ce689-4859-4fd3-b6f7-8822729a7f19
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: Yes. CVR has 2 boys hostels and 2 girls hostels with a total capacity of 1250 students. AC rooms cost Rs. 1,60,000/year and non-AC rooms cost Rs. 1,35,000/year. Refundable caution deposit is Rs.
+
+================================================================================
+CHUNK NUMBER: 151
+CHUNK ID: 816b7c71-0b52-4bfc-a733-8ad8857c2549
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+1,35,000/year. Refundable caution deposit is Rs. 10,000.
+
+================================================================================
+CHUNK NUMBER: 152
+CHUNK ID: a812f9a5-cc25-4845-b8f0-0218c4114491
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Does CVR have transportation/bus facility?
+A: Yes. CVR operates 50+ bus routes covering all major areas of Hyderabad and Secunderabad. Contact: Mr. Y. Krishna, 9849028147 or 8523028147.
+
+================================================================================
+CHUNK NUMBER: 153
+CHUNK ID: 033deabd-d479-48ef-bc4f-97b1af81b063
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What is the internet speed on CVR campus?
+A: Approximately 3 Gbps with campus-wide Wi-Fi.
+
+================================================================================
+CHUNK NUMBER: 154
+CHUNK ID: d335e381-f249-4adc-8a99-0855aeb0b6ce
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: How many books does CVR library have?
+
+================================================================================
+CHUNK NUMBER: 155
+CHUNK ID: 5dd55c0d-32bd-44ab-99a5-9f85b9367d58
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: The library has 87,582 books, 17,046 reference titles, and 191 journals. It also provides access to IEEE Digital Library, ASME, ASCE, NDLI, NPTEL, and other digital resources.
+
+================================================================================
+CHUNK NUMBER: 156
+CHUNK ID: 4bcd6d78-eded-4cec-9427-9d2af89dc293
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What sports facilities does CVR have?
+
+================================================================================
+CHUNK NUMBER: 157
+CHUNK ID: c9ecf95d-9e2e-4116-89b1-afc232caca7b
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: CVR has 2 volleyball courts, 1 basketball court, 1 throwball court, 1 badminton court, 1 cricket ground with floodlights, 1 football ground, and indoor facilities including table tennis, chess,
+
+================================================================================
+CHUNK NUMBER: 158
+CHUNK ID: b34cbdcb-e41d-41fe-bbcc-5ee55d54bbf5
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+indoor facilities including table tennis, chess, billiards, gymnasium, and carrom. There are two full-time coaches.
+
+================================================================================
+CHUNK NUMBER: 159
+CHUNK ID: c44d14d9-058f-465a-9093-0290ceea31d3
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What is the seating capacity of CVR auditorium?
+A: The CVR auditorium has a seating capacity of 1500. It is fully air-conditioned, Wi-Fi enabled, and has four high-powered LCD projectors.
+
+================================================================================
+CHUNK NUMBER: 160
+CHUNK ID: 11eb7407-3499-4b8a-b888-fa88d64e3dc6
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: Does CVR have a Minor Degree program?
+
+================================================================================
+CHUNK NUMBER: 161
+CHUNK ID: b3ca94e9-3b79-4151-9937-55a727ed63ad
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: Yes. B.Tech students from 3rd year onwards can pursue a Minor Degree in AI&ML, Cyber Security, Data Science, or IoT by completing 18 additional credits beyond the 160 major credits.
+
+================================================================================
+CHUNK NUMBER: 162
+CHUNK ID: f06e25d2-0c0f-4f2b-aae2-034e4f7bfd0b
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What awards has CVR received?
+
+================================================================================
+CHUNK NUMBER: 163
+CHUNK ID: b7c86935-9d65-4932-ba74-83bd8082bf29
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+A: CVR has received the National Employability Award for 10 consecutive years, NAAC 'A' Grade, 4-star IIC rating, and is ranked AAAA by Careers360. NIRF has placed CVR in the 101-150 category
+
+================================================================================
+CHUNK NUMBER: 164
+CHUNK ID: 52382c0a-e19f-4309-9003-4a57f2649c8d
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+NIRF has placed CVR in the 101-150 category multiple times.
+
+================================================================================
+CHUNK NUMBER: 165
+CHUNK ID: 61bb5687-e9d3-476d-a62d-bfa4ef1ca4a5
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: How many computer labs does CVR have?
+A: CVR has 35 state-of-the-art computer labs with Lenovo, Dell, and Apple systems.
+
+================================================================================
+CHUNK NUMBER: 166
+CHUNK ID: a34ebf6e-b526-4bcb-b265-92cf4f875138
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: What is the campus area of CVR?
+A: CVR's campus spans 33 acres with more than 63,771 square meters of built-up area, housing 95 classrooms and 120 laboratories.
+
+================================================================================
+CHUNK NUMBER: 167
+CHUNK ID: 8a381824-644a-4543-a621-fdec3f59719f
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: How to contact CVR for admissions?
+A: For admissions, email snreddy@cvr.ac.in or call 08414 661601 / 09959834090.
+
+================================================================================
+CHUNK NUMBER: 168
+CHUNK ID: 2ec7a6f9-dd37-46e9-bbf6-2730c033df3e
+METADATA: {'source': '08_faq.txt'}
+--------------------------------------------------------------------------------
+Q: How to contact CVR for placements?
+A: For placement enquiries, email placement@cvr.ac.in.
+

@@ -14,10 +14,11 @@ import shutil
 from pathlib import Path
 
 from PyPDF2 import PdfReader
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
-from langchain.schema import Document
+from langchain_core.documents import Document
 
 BASE_DIR     = Path(__file__).parent
 RAG_DATA_DIR = BASE_DIR / "rag_data"
@@ -86,8 +87,8 @@ def main():
     # Split into chunks
     print("\nSplitting into chunks...")
     splitter = RecursiveCharacterTextSplitter(
-        chunk_size=1000,
-        chunk_overlap=200,
+        chunk_size=200,
+        chunk_overlap=50,
         separators=["\n\n", "\n", " ", ""],
     )
     chunks = splitter.split_documents(all_docs)
