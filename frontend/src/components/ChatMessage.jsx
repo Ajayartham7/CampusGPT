@@ -1,4 +1,5 @@
 import ReactMarkdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 
 export default function ChatMessage({ message }) {
   const isUser = message.role === "user";
@@ -10,7 +11,7 @@ export default function ChatMessage({ message }) {
         {isUser ? (
           message.content
         ) : (
-          <ReactMarkdown>{message.content}</ReactMarkdown>
+          <ReactMarkdown remarkPlugins={[remarkGfm]}>{message.content}</ReactMarkdown>
         )}
       </div>
       {isUser && <div className="avatar user-avatar">You</div>}
