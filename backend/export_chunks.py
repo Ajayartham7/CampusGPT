@@ -1,52 +1,73 @@
 
+import sqlite3
 from pathlib import Path
 
-from langchain_huggingface import HuggingFaceEmbeddings
-from langchain_chroma import Chroma
-
-# Project paths
 BASE_DIR = Path(__file__).parent
-VECTOR_DB_DIR = str(BASE_DIR / "vector_db_dir")
-
+DB_PATH = BASE_DIR / "vector_db_dir" / "chroma.sqlite3"
 OUTPUT_FILE = BASE_DIR / "all_chunks.txt"
 
-# Load the same embedding model used during vectorization
-embeddings = HuggingFaceEmbeddings(
-    model_name="sentence-transformers/all-mpnet-base-v2"
+# Open database in read-only mode
+conn = sqlite3.connect(
+    f"file:{DB_PATH.as_posix()}?mode=ro",
+    uri=True
 )
 
-# Connect to existing ChromaDB
-vectorstore = Chroma(
-    persist_directory=VECTOR_DB_DIR,
-    embedding_function=embeddings
-)
+cursor = conn.cursor()
 
-# Retrieve all stored chunks
-data = vectorstore.get(
-    include=["documents", "metadatas"]
-)
+# Retrieve all stored document chunks
+cursor.execute("""
+    SELECT id, string_value
+    FROM embedding_metadata
+    WHERE key = 'chroma:document'
+    ORDER BY id
+""")
 
-# Export all chunks into one text file
+documents = cursor.fetchall()
+
 with open(OUTPUT_FILE, "w", encoding="utf-8") as file:
 
     file.write("CVR COLLEGE KNOWLEDGE ASSISTANT\n")
-    file.write("COMPLETE VECTOR DATABASE CHUNKS\n")
-    file.write("=" * 80 + "\n\n")
+    file.write("COMPLETE CHROMADB DOCUMENT CHUNKS\n")
+    file.write("=" * 100 + "\n\n")
 
-    total_chunks = len(data["ids"])
+    file.write(f"TOTAL CHUNKS FOUND: {len(documents)}\n\n")
 
-    file.write(f"TOTAL CHUNKS: {total_chunks}\n\n")
+    for index, (record_id, content) in enumerate(documents, start=1):
 
-    for i in range(total_chunks):
+        # Retrieve metadata belonging to this chunk
+        cursor.execute("""
+            SELECT key, string_value, int_value, float_value, bool_value
+            FROM embedding_metadata
+            WHERE id = ?
+            AND key != 'chroma:document'
+        """, (record_id,))
 
-        file.write("=" * 80 + "\n")
-        file.write(f"CHUNK NUMBER: {i + 1}\n")
-        file.write(f"CHUNK ID: {data['ids'][i]}\n")
-        file.write(f"METADATA: {data['metadatas'][i]}\n")
-        file.write("-" * 80 + "\n")
+        metadata_rows = cursor.fetchall()
 
-        file.write(data["documents"][i] or "[EMPTY DOCUMENT]")
+        file.write("=" * 100 + "\n")
+        file.write(f"CHUNK NUMBER: {index}\n")
+        file.write(f"INTERNAL RECORD ID: {record_id}\n")
+        file.write("-" * 100 + "\n")
+
+        file.write("METADATA:\n")
+
+        for key, string_val, int_val, float_val, bool_val in metadata_rows:
+            value = next(
+                (v for v in (string_val, int_val, float_val, bool_val)
+                 if v is not None),
+                None
+            )
+            file.write(f"{key}: {value}\n")
+
+        file.write("\nDOCUMENT CONTENT:\n")
+        file.write(content or "[EMPTY DOCUMENT]")
         file.write("\n\n")
 
-print(f"Successfully exported {total_chunks} chunks!")
-print(f"File saved at: {OUTPUT_FILE}")
+conn.close()
+
+print("=" * 60)
+print("EXPORT COMPLETED")
+print("=" * 60)
+print("Total chunks exported:", len(documents))
+print("Output file:", OUTPUT_FILE)
+print("File exists:", OUTPUT_FILE.exists())

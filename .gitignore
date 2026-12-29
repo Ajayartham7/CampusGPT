@@ -45,3 +45,24 @@ frontend/*.local
 .idea/
 *.suo
 *.sw?
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# ChromaDB
+backend/vector_db_dir/
+backend/vector_db_dir_backup/
+
+# Generated exports
+backend/all_chunks.txt
+
+# Backup source folders
+backend/rag_data_old/
+backend/rag_data_old2/
