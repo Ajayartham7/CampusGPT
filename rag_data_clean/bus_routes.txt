@@ -1,0 +1,69 @@
+SECTION: College Bus Routes (All 54 Routes) and Transport
+SOURCE: https://cvr.ac.in/home4/index.php/buses
+EXTRACTED DATE: 2026-12-23
+
+=== TRANSPORT OVERVIEW ===
+Transportation In-Charge: Mr. Y. Krishna
+Phone: 9849028147 / 8523028147
+Note: Routes and stops may be revised from time to time.
+Late Bus Timings (working days): Up to 6:00 PM for Library users; up to 6:30 PM for Sports participants.
+
+Public RTC Bus Routes (alight at Mangalpalli stop):
+- Route No. 277: From Koti / MGBS
+- Route No. 279: From JBS, Secunderabad
+
+=== EXCLUSIVE COLLEGE BUS ROUTES (1 TO 54) ===
+Route 1 | Driver: Murthy | Phone: 9553449549 | Suraram 6.50 AM - Jeedimetla - Shapur - Chintal - IDPL - Balanagar X Road - Peeroz Guda - Bowenpally (CMR Function Hall) - Bapuji Nagar - Tadbund - Paradise - Amma Hospital (Hasthinapuram) - College
+Route 2 | Driver: Ramachandraiah | Phone: 7731914909 | Mehdipatnam (Before Rythu Bazar) 7.05 AM - Rathibowli - Raya Dharga - Nanakramguda - Gachibowli - Narsing Service Road - College
+Route 3 | Driver: C. Sudhakar Reddy | Phone: 9908360987 | Indira Park 7:05 AM - TDP Office - Ashok Nagar X Road (Before Khaman) - RTC X Road Sandhya Theatre - Bus Bhavan - Ramnagar Gundu - Vidya Nagar - Shivam Road - Amberpet - Mukaram Hotel - TV Studio - Ramanthapur Bharat Petrol Pump - Rock Town - College
+Route 4 | Driver: Mahender | Phone: 9912058673 | Pedda Amberpet Checkpost 7.50 AM - Laxma Reddy Palem - Word & Deed - Nayara Petrol Pump - Injapur - College
+Route 5 | Driver: Mohd Waliuddin | Phone: 9398469184 | Bollaram Railway Station 7.00 AM - Risala Bazar - Macha Bollaram - Old Alwal IG Statue - Alwal Bus Stop - Lothukunta (China Bazar) - Lal Bazar - Thirumalagiri - Kharkhana (Adidas Showroom) - YMC - Street No. 8 - Snehapuri Colony - College
+Route 6 | Driver: Vishnu | Phone: 9652451198 | Hastinapuram Signal 8.15 AM - College
+Route 7 | Driver: Madhukar Reddy | Phone: 9963220970 | Vinayaka Nagar Bus Stop 7:25 AM - Safil Guda - Anandbagh - RK Nagar - Vani Nagar - Anutex - Malkajgiri - Sai Ram Theatre - Mirjalguda - Thukaramgate - Mettuguda - Tarnaka - College
+Route 8 | Driver: Srinivas Reddy | Phone: 9849330986 | Mother Dairy 7:25 AM - DD Colony (Hotel Management) - Prashanth Nagar (Shivam Road) - SBI / Bakers Q (Shivam Road) - Sri Ramana Theatre - Amberpet Dargah - College
+Route 9 | Driver: Rama Krishna | Phone: 9700123734 | Vijaya Laxmi Theatre 8:00 AM - Chintalkunta - Vishnu Theatre - Panama - Prashanth Nagar Reliance Fresh - RED Tank - Area Hospital - Injapur - College
+Route 10 | Driver: Srinivas | Phone: 9951108428 | Nalgonda X Road 7:35 AM - Chanchal Guda Jail - Madannapet - Dhobighat - Vinayak Nagar - Bharat Garden - Champapet - Sama Narasimha Reddy Garden - Sindhura Hotel - College
+Route 11 | Driver: Shekar Reddy | Phone: 7702210878 | Area Hospital (Vanasthalipuram) 8.15 AM - NGO's Bus Stop - BN Reddy (More) - College
+Route 12 | Driver: Narsimha | Phone: 9618125272 | Masquati (Yamjal) 8.20 AM - Yamjal - Ragannaguda - Manneguda RTO Office - Bongloor - College
+Route 13 | Driver: A. Kumara Swamy | Phone: 9676768182 | Satya Nagar 7:40 AM - Maruthi Nagar - Swetha Garden - Rajarajeswari Temple - Mohan Nagar - New Nagole - College
+Route 14 | Driver: Sridhar Reddy | Phone: 8328663091 | Film Nagar 7:00 AM - Jubilee Hill Check Post - TV9 - Panjagutta - Nims - Irrum Manzil - Khairatabad - Lakdikapul - Abids - Big Bazar - Gujarathgally - Koti Womens College - Chadargattu - IS Sadan - KarmanGhatt (Yadagiri Function Hall) - College
+Route 15 | Driver: Ramachandra | Phone: 9640867806 | Sitapalmandi 7:10 AM - Namalagundu - Warasiguda - Warasiguda (ATM) - Jamia Osmania Railway Station - Adikmet (Clinic) - Ram Nagar Gundu (Babai Hotel) - Vidya Nagar (Turning Point) - Andhra Mahila Sabha - Tilak Nagar - Vishal Shopping Mall - Hyd. Public School - Pragathi Nagar Khaman - Uppal NSL - Bharath Petrol Pump (Ramanthapur) - Bata SBI (Kamineni) - College
+Route 16 | Driver: Kiran | Phone: 9948639808 | Bagh Lingampally (Park) 7:25 AM - Vidya Nagar - Nallakunta - Shankar Mutt - Koranti (Fever Hospital) - Tilak Nagar - 6 No. - Sriramana Theatre - Police Line - Ali Cafe - RTO Office - Musarambagh - TV Tower - DSNR - Sai Baba Temple - Central Grammer School (Hasthinapuram) - College
+Route 17 | Driver: Narsimha Reddy | Phone: 9849329857 | Yapral Circle 7.05 AM - Yapral Water Tank - Ammuguda X Road - Sainikpuri X Road - AS Rao Nagar - Radhika Theatre - Ashok Nagar - Mallapur Bridge - Nacharam X Road - Nacharam Police Station - HMT - College
+Route 18 | Driver: Srinivas Reddy | Phone: 7036577953 | Dammaiguda - Saketh 7:05 AM - Kapra - North Kamala Nagar - HB Bus Stop - HB Colony II Phase - HB Colony I Phase - Vijayanthi Theatre - Habsiguda X Road - College
+Route 19 | Driver: Krishna | Phone: 9948486727 | City College 7:35 AM - Afjal Gunj - Darushifa Majid - Nalgonda X Road - Yashoda Hospital - Super Bazar - Kothapet Signal - NTR Nagar - RR Court (LB Nagar) - College
+Route 20 | Driver: Khadeer | Phone: 9963195755 | Owaisi (7.40 am) - Swagath Hotel - Bhairamalguda - GJR Garden - Bhairamalguda Katta - College
+Route 21 | Driver: Niranjan | Phone: 9550543236 | Route stops not listed on website
+Route 22 | Driver: Vishnu | Phone: 9618557157 | TNR Apartment 7.35 AM - Gaddi Annaram Muncipal Office - Chowdi - Saroor Nagar (Municipal Office) - HUDA Complex - Kothapet X Road - LB Nagar Metro Station - College
+Route 23 | Driver: Balram | Phone: 6309044435 | Gandhi Nagar Khaman 7:10 AM - Kavadiguda (Kalpana, Praga Tools) - Musheerabad - Padma Rao Nagar Chilkalguda - NGRI - Nagole - B.N. Reddy Reservoir - Manneguda X Road - College
+Route 24 | Driver: Janardhan | Phone: 6302847051 | Liberty 7:25 AM - Tata Show Room - Himayat Nagar X Road - Old MLA Quarters - Narayanguda - Kachiguda X Road - Vysya Hostel - Nimboliadda - Saidabad - IBP Pump - Singareni Colony - Green Park Colony - College
+Route 25 | Driver: Agamaiah | Phone: 9652229368 | Medipally 7.35 AM - Chengicherla X Road - Jodumetla - ORR - College
+Route 26 | Driver: Sandeep Reddy | Phone: 9848904756 | Thatti Annaram X Roads 7.40 AM - Bandla Guda - Indu Aranya - South End Park - Mansoorabad X Road - Ayyappa Temple - Sahara X Road - More - Chithraseema Colony - College
+Route 27 | Driver: A. Sarvotham Reddy | Phone: 9866917930 | Dathunagar 7:55 AM - Balapur X Road - Lenin Nagar - Udyog Nagar - Kakatiya School - Sri Chaitanya School - Venkatadri Colony - Adibatla TCS - College
+Route 28 | Driver: Yadaiah | Phone: 9951223590 | Saroornagar Lake 7:40 AM - Sivaganga - RED Cross - DSNR - Astalaxmi Temple - LB Nagar - Hasthinapuram Signal - College
+Route 29 | Driver: Laxmi Narayana | Phone: 9440940368 | Bandla Guda 7:45 AM - Anand Nagar - Ananthula Garden - Sujatha Hotel - College
+Route 30 | Driver: Chelma Reddy | Phone: 9010983392 | Gayatrinagar 'X' Road 7:50 AM - Jillalaguda - Meerpet - Narayana IIT Olympiad School - Meerpet Police Station - Prashanth Hill 'X' Road - College
+Route 31 | Driver: Srinivas | Phone: 9381341381 | Boduppal Depot 7.40 AM - Pochamma Temple - Canara Nagar - Narapally - ORR - College
+Route 32 | Driver: Jangaiah | Phone: 9441352093 | Chaitanyapuri 7:35 AM - Jain Temple - Mohan Nagar - Sai Baba Temple - College
+Route 33 | Driver: Kondal Reddy | Phone: 9160530629 | DSNR 7:55 AM - Kamala Hospital - Rajadhani - Chaitanyapuri - Kothapet - Rythu Bazar - College
+Route 34 | Driver: Sudhakar | Phone: 9063983440 | 7.45 AM - Nandi Hills - Prashanth Hills X Road - Almasguda - Sri Sri Home - Gurramguda - College
+Route 35 | Driver: Laxma Reddy | Phone: 9908304449 | Nizampet X Roads 7.00 AM - JNTU - Vivekananda Nagar - Kukatpally - Y Junction - Bharath Nagar - Erragadda - SR Nagar (Circle) - Mythri Vanam - Ameerpet (Kanakadurga Temple) - Lal Bungalow - Life Style - HPS - Shopper's Stop - Anand Theatre - College
+Route 36 | Driver: Sridhar Reddy | Phone: 9550299927 | 8:00 AM - Nandi Hills - Bharathi School - Hanuman Temple - College
+Route 37 | Driver: P. Dhasarath Reddy | Phone: 9177770023 | 8.00 AM - Omkar Nagar (Petrol Pump) - Central Grammer School - College
+Route 38 | Driver: Ramesh | Phone: 9866571769 | Alpha School 7:55 AM - Chintalkunta - Agamaiah Colony - SBH ATM - Panama Post Office - Ganesh Temple - Red Tank - Vanitha Super Market - DPS School - BN Reddy (More) - Brahmanpally - Mangalpally - College
+Route 39 | Driver: Bikshapathi | Phone: 9701166973 | Route stops not listed on website
+Route 40 | Driver: Md Hymath | Phone: 9885654506 | Laxmi Nagar 7:20 AM - Jyothi Nagar - Karahan Chowrasta - Attapur - Hyderguda - Upparapally - Dairy Farm - Aramgar X Road - Durga Nagar - Chandrayan Gutta - Baba Nagar - College
+Route 41 | Driver: G. Kumar | Phone: 8096144421 | Nagaram X Roads 7.10 AM - Chakripuram - Kushaiguda - ECIL - SP Nagar - Kamala Nagar - Housing Board Phase-I - Lalapet - Ram Talkies - White House - Tarnaka - Alkapuri Road No. 1 - College
+Route 42 | Driver: Anil | Phone: 9398410041 | SR College (CCMV Colony - Bodduppal) 7.25 AM - Indira Nagar - Boduppal X Road - Ambedkar Statue - NTR Statue - Bodduppal Khaman - Firzadiguda Khaman - Aditya Hospital - Uppal Bus Stand - Gandhi Statue - Current Junction - Raja Laxmi Theatre (Uppal) - College
+Route 43 | Driver: Asif | Phone: 9515448661 | Hayathnagar (RTC Colony) 7.40 AM - Siva Sindhu - Govt High School - Vaidehi Colony - College
+Route 44 | Driver: Nagesh | Phone: 9908016129 | Tangrilla Apartments 8.05 AM - ME Reddy Function Hall - Sushma Theatre - Raith Bazar - Ravindra Bharathi School - College
+Route 45 | Driver: Y. Laxma Reddy | Phone: 9948029392 | Miyapur 7.10 AM - Allwyn X Roads - Kondapur X Road - Kothaguda - Anjaiah Nagar - College
+Route 46 | Driver: Yadaiah | Phone: 9951169910 | 7.55 AM - Bhagyalatha - Hospital - Shanthi Nagar - Sarada Nagar - High Court Colony - Kamala Nagar - Raithu Bazar - Sri Indu College - College
+Route 47 | Driver: Srinivas | Phone: 9912536884 | St No. 8 (Habsiguda) 7.25 AM - Ramanthapur Church - Uppal Metro Station - Nagole Bridge - Rock Town Reliance Pump - College
+Route 48 | Driver: Prabhakar Reddy | Phone: 9948906820 | East Anand Bagh 7:10 AM - ZTS - Carban - H.B. I Phase - Noma Function Hall - Chilakanagar - Srinivasa Heights (Bersheeba Church) - Survey of India - Sagar Complex - College
+Route 49 | Driver: Srisailam | Phone: 9948879959 | 7.50 AM - Sai Nagar - Shivaji Chowk - Badangpet Road - Badangpet X Road - Srinilayam - MVSR - Nadergul - Adibatla Village - College
+Route 50 | Driver: Yadaiah | Phone: 9985061819 | Kuntloor 7.50 AM - Bharathi Petrol Pump (Kuntloor) - Dairy Farm (Kuntloor) - Mandal Office (Hayathnagar) - RTC Depot (Hayathnagar) - College
+Route 51 | Driver: Basava Raju | Phone: 9701005198 | Langer House Bus Stop (Bapughat) 7.25 AM - Sun City - Bandlaguda - Kali Mandir - Appa Junction - Tukkuguda - Kongara - College
+Route 52 | Driver: Krishna Reddy | Phone: 8790072219 | Mandamallamma Bharath Petrol Pump 7.45 AM - HP Pump - Ananth Reddy Garden - Gayathri Nagar - TKR Khaman - TKR College - Manasa Garden - College
+Route 53 | Driver: Krishna | Phone: 9396566657 | Hayathnagar (Bawarchi Hotel) 7.50 AM - Nayara Petrol Pump - Bachpan School (Injapur) - Bharath Petrol Pump (Injapur) - College
+Route 54 | Driver: Gopal | Phone: 9963833781 | 7.10 AM - SR Nagar - Alkapuri - Kamineni - BN Reddy - College

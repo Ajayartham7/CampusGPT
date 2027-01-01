@@ -1,0 +1,73 @@
+SECTION: Infrastructure and Facilities
+SOURCE: https://cvr.ac.in/home4/index.php/campus, library-infra, sports, computer-center, hostel, student-center, health-centre
+EXTRACTED DATE: 2026-12-23
+
+=== CAMPUS ===
+Source: https://cvr.ac.in/home4/index.php/campus
+
+- Campus Area: 33 acres
+- Built-up Area: Over 63,771 sqm
+- Classrooms: 95 classrooms (equipped with LCD projectors)
+- Laboratories: 120 laboratories (equipped with LCD projectors)
+- Conference Rooms: Air-conditioned conference rooms
+- Auditorium: Fully air-conditioned Auditorium with 1,500 seating capacity, Wi-Fi, and 4 high-powered LCD projectors
+- Dedicated Buildings: Independent 3-storied Library building and independent 4-storied Student Centre
+- Power Backup: All laboratories are backed by UPS and >500 kVA captive generators
+
+=== LIBRARY ===
+Source: https://cvr.ac.in/home4/index.php/library-infra
+
+- Building: Dedicated 3-storied building (1,450-1,460 sqm) exclusively for Library and Postgraduate Research facilities.
+- Collection: 87,582 books, 17,046 reference titles, and 191 journals (e-resources table lists 193 print journals and magazines).
+- Digital Library: 30 multimedia PCs with full access to:
+  - IEEE (206 journals)
+  - ASME (34 journals)
+  - ASCE (38 journals)
+  - DELNET (858 journals, 2,128 books)
+  - IESTC (1,825 resources)
+  - KNIMBUS with remote access (10,014 journals, 16,704 books)
+  - NDLI (National Digital Library of India)
+  - NPTEL
+- Remote Access: Provided to both faculty and students.
+- Late Bus Facility: College bus operates up to 6:00 PM on working days for students using the library.
+- Library Staff:
+  - Professor Incharge-Library: Dr. Lalithendra Kurra
+  - Librarian: Mrs. G Bindu
+
+=== SPORTS ===
+Source: https://cvr.ac.in/home4/index.php/sports
+
+- Outdoor Facilities: 2 Volleyball courts, 1 Basketball court, 1 Throwball court, 1 Badminton court, 1 Cricket Ground (with floodlights), and 1 Football Ground.
+- Indoor Facilities: Table Tennis, Chess, Billiards, Gym, and Carroms.
+- Coaching: Two full-time coaches on staff.
+- Late Bus Facility: College bus operates up to 6:30 PM on working days for students playing sports.
+
+=== COMPUTING INFRASTRUCTURE ===
+Source: https://cvr.ac.in/home4/index.php/computer-center
+
+- Computer Labs: 35 computer labs equipped with Lenovo, Dell, and Apple systems and servers.
+- Internet & Network: High-speed internet (~3 Gbps) with campus-wide Wi-Fi.
+- Faculty Systems: All faculty are provided with PCs / laptops.
+- Major Events Hosted: Regularly hosts online recruitment examinations and hosted the inaugural Smart India Hackathon.
+
+=== HOSTEL (ACADEMIC YEAR 2026-27) ===
+Source: https://cvr.ac.in/home4/index.php/hostel
+
+- Established: 2009-10
+- Facilities: Two boys' hostels and two girls' hostels on campus.
+- Combined Capacity: 1,250 students (AY 2026-27).
+- Annual Hostel Fees (2026-27):
+  - A/C Room (Boys / Girls): Rs. 1,70,000 per year
+  - Non-A/C Room (Boys / Girls): Rs. 1,45,000 per year
+  - Refundable Caution Deposit: Rs. 10,000
+
+=== STUDENT CENTRE ===
+Source: https://cvr.ac.in/home4/index.php/student-center
+
+- Independent 4-storied building housing the canteen, gym, indoor sports facilities, medical centre, and placement office.
+
+=== HEALTH CENTRE ===
+Source: https://cvr.ac.in/home4/index.php/health-centre
+
+- Staffed by a dedicated doctor and nurses.
+- Equipped with basic inpatient facilities (beds for short-term care) and an on-campus ambulance for emergencies.

@@ -1,0 +1,113 @@
+SECTION: About Us
+SOURCE: https://cvr.ac.in/ and https://cvr.ac.in/home4/
+EXTRACTED DATE: 2026-12-23
+
+=== INSTITUTION OVERVIEW ===
+Institution Name: CVR College of Engineering
+EAMCET Code: CVRH
+Founded: 2001 (Cherabuddi Education Society registered in January 1999 as an NRI-promoted society)
+Affiliation: Jawaharlal Nehru Technological University, Hyderabad (JNTUH)
+Status: UGC Autonomous Institution (granted autonomous status by UGC in less than 12.5 years since establishment, the shortest time among 300+ colleges in the Telangana / Osmania University area)
+Approval: AICTE Approved
+
+The Cherabuddi Education Society was registered in January 1999 as an NRI-promoted society. The Society aims at creating a state-of-the-art engineering institution in association with leading NRI technology professionals and well-known academicians of the twin states of Telangana and Andhra Pradesh, harnessing technical excellence with a commitment to the ethos of 'useful learning'.
+
+=== ACCREDITATIONS AND RECOGNITIONS ===
+NAAC Accreditation:
+- Cycle I: Accredited by NAAC with 'A' Grade (2016 to 2021)
+- Cycle II: Reaccredited by NAAC with 'A' Grade (2022 to 2027)
+
+NBA Accreditation:
+- Seven UG Programmes and Four PG Programmes accredited by the National Board of Accreditation (NBA) under Tier-1.
+- Awarded six-year NBA accreditation for two courses.
+
+Rankings and Awards (as highlighted on cvr.ac.in):
+- NIRF: Rated in the 101-150 band for the fourth time.
+- The Week: Rated 2nd best private engineering college in Telangana and 43rd in India.
+- Careers360: Ranked AAAA.
+- Career Connect: Ranked 4.5 stars out of 5.0.
+- National Employability Award: Won for the tenth consecutive year; included in the top 10% of campuses nationally.
+- Institution's Innovation Council (IIC): Rated 4 stars.
+- Selected for NewGen IEDC.
+- Ranked among the 100 best engineering colleges in India and 3rd best college in Telangana.
+- Dr. Sengathir (Professor of IT) ranked among the World's Top 2% Scientists by Stanford University.
+- Director Prof. K. Ramasastri awarded the Lifetime Achievement Award by ISTE.
+
+=== VISION AND MISSION ===
+Source: https://cvr.ac.in/home4/index.php/institute-vision-and-mission
+
+Vision:
+To be a state of the art institution of engineering in pursuit of excellence, in the service of society.
+
+Mission:
+1. To excel in providing quality education at undergraduate and graduate levels.
+2. To encourage research and innovation.
+3. To provide infrastructure and facilities to meet the latest technological needs.
+4. To establish Centres of Excellence through active interaction with industry.
+5. To nurture students towards holistic development with human values and ethics.
+
+=== CHAIRMAN'S MESSAGE ===
+Source: https://cvr.ac.in/home4/index.php/chairman-message
+
+Chairman: Dr. Raghava Cherabuddi
+Email: raghava@cvr.ac.in
+Summary: Highlights CVR's founding in 2001 and growth into one of the top 3 private engineering colleges in Telangana, ranked in the 101-150 band by MHRD/NIRF. Notes NBA accreditation awarded three times in 15 years, National Employability Award recognition, 550+ teaching and non-teaching staff, and close to 100 Ph.D. faculty members. (Note: The text posted on this page dates back to around 2018.)
+
+=== CHERABUDDI EDUCATION SOCIETY ===
+Source: https://cvr.ac.in/home4/index.php/cherabuddi-society
+
+NRI Members:
+- Dr. Raghava V Cherabuddi
+- Dr. Noel N Deep
+- Smt. Sujana Cherabuddi (Honorary Secretary)
+- Dr. Lakshmi Deep
+- Dr. Rakesh Lattupalli
+
+Indian Members:
+- Dr. Chukka Ramaiah
+- Prof. Pannalal
+- Dr. Vijaya Hegde
+
+Advisors:
+- Dr. C. Madhusudana Reddy
+- Dr. Magdy Bayoumi
+
+=== LEADERSHIP: DIRECTOR, PRINCIPAL, AND DEANS ===
+Director:
+Source: https://cvr.ac.in/home4/index.php/director
+Name: Prof. K. Rama Sastri, B.E., M.E., Ph.D. (IIT Madras, 1976)
+Email: director@cvr.ac.in
+Profile: Former Rector of JNTU (until July 2002); previously served as Professor, HoD, Vice-Principal, Principal, Director, and Registrar at JNTU. Published 25+ papers and guided 30+ M.Tech. projects. Recipient of the AP State Government Best Teacher Award (1994) and ISTE Lifetime Achievement Award. Principal of CVR since 2002 and Director since 2008.
+
+Principal:
+Source: https://cvr.ac.in/home4/index.php/principal
+Name: Dr. K. Ramamohan Reddy, Professor of Civil Engineering
+Email: principal@cvr.ac.in
+Role: Principal, CVRCE
+Profile: Professor of Civil Engineering and Principal of CVR College of Engineering. Also serves as Member Secretary of the Governing Body and Chairman of the Academic Council. Contact via principal@cvr.ac.in.
+
+Dean, Academics:
+Source: https://cvr.ac.in/home4/index.php/deans/dean-academics
+Name: Dr. Nayanathara K Sattiraju, Ph.D. (NIT Warangal, 2003; BE and ME from Osmania University)
+Email: dean.academics@cvr.ac.in
+Profile: Served as Principal of CVR from 2014 to 2022.
+
+Dean, Career Development Centre & Industry and International Relations (CDC & IIR):
+Source: https://cvr.ac.in/home4/index.php/deans/dean-career-development-centre-industry-and-international-relations
+Name: Ms. Vijaya Mair, MBA, (Ph.D.)
+Profile: 26+ years of professional experience including DELL, HP, and Brigade India. Focuses on international research collaborations, student and faculty exchange, internships, and study abroad. Awards include Top 100 Placement Minds 2026 (LamiCons), Outstanding Leadership & Placements (ET Media, July 2026), Dynamic Placement Officer Award (Virtusa), and Women Leadership Excellence Award (2024).
+
+Dean, Planning & Coordination:
+Source: https://cvr.ac.in/home4/index.php/deans/dean-planning-coordination
+Name: Dr. M.V. Seshagiri Rao, Ph.D. (Civil Engineering)
+Email: deanpnc@cvr.ac.in
+Profile: 37 years of experience, 190+ research papers, guided 20 Ph.D. scholars and 150+ M.Tech. projects.
+
+Dean, Research:
+Source: https://cvr.ac.in/home4/index.php/deans/dean-research
+Name: Prof. K. Lal Kishore, Ph.D. (IISc Bangalore)
+Profile: Former Vice-Chancellor of JNTUA, Ananthapur (2012-2015); 46+ years teaching experience, 228+ publications, guided 34 Ph.D. scholars, and authored 6 textbooks.
+
+Governance and Associate Deans listed on cvr.ac.in:
+- Governance Bodies: Governing Body, Academic Committee, Academic Council, Board of Studies.
+- Associate Dean Portfolios: Academics, Accreditations, Alumni Affairs, Approvals, Faculty Affairs, First Year Engineering, Hostel Affairs, Research, Student Affairs.

@@ -1,0 +1,21 @@
+SECTION: Alumni
+SOURCE: https://cvr.ac.in/alumni/
+EXTRACTED DATE: 2026-12-23
+
+=== OFFICE OF ALUMNI AFFAIRS ===
+- Registered Body: CVR Alumni Association, registered in the year 2007 (Registration Number: 486).
+- Purpose: Foster and strengthen the bond between the alma mater and alumni worldwide through department-level alumni groups, reunions, mentoring, and knowledge-sharing sessions.
+
+=== VISION ===
+To invite Alumni to serve as active stakeholders of the college who contribute in the pursuit of academic excellence and to make them serve as the ambassadors of the college.
+
+=== MISSION ===
+1. To welcome all the old students to join the Alumni Association.
+2. To offer an enabling platform for Alumni to serve as an industry interface.
+3. To present Alumni in the Board of Studies (BoS) and Internal Quality Assurance Cell (IQAC) and invite insights and suggestions on new course structure and syllabi.
+4. To provide incubation facilities for the alumni to translate their ideas into products.
+
+=== ALUMNI ENGAGEMENT AND CHAPTERS ===
+- Engagement Areas: BoS & IQAC representation, MoUs, Tech Talks, Exhibits, FDPs, Campus Drives, Wall of Fame, Alumni Awards.
+- Chapters: India Chapter and Foreign Chapters.
+- Reunions: On-Campus Reunions and Overseas Reunions.

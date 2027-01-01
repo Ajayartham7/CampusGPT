@@ -1,89 +1,54 @@
-"""
-FastAPI backend for CampusGPT.
+"""FastAPI application for CVR College Student Query Assistant."""
 
-Key fixes over the original api.py:
-  1. Uses a synchronous `def chat(...)` handler so LangChain/Groq/Chroma calls
-     run in FastAPI's threadpool instead of blocking the async event loop.
-  2. Returns deduplicated `sources` alongside `answer` (fully backward-compatible
-     with frontends that only read `data.answer`).
-  3. Adds `DELETE /chat/{session_id}` to clear a user's backend chat history.
-  4. Reads allowed CORS origins from CORS_ORIGINS env var with localhost defaults.
-  5. Removes unused imports and cleans up startup/error handling.
-"""
-
-from __future__ import annotations
-
+import json
 import logging
 import os
-from contextlib import asynccontextmanager
+from typing import Any, Dict, List, Optional
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, Header, HTTPException
+
+logger = logging.getLogger("campusgpt.api")
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from chatbot import clear_session_history, create_chain
-
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(asctime)s | %(levelname)s | %(name)s | %(message)s",
-)
-logger = logging.getLogger(__name__)
-
-chain = None
-
-
-# ── Lifespan: initialize RAG chain at startup ────────────────────────────────
-
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    global chain
-    logger.info("Initializing CVR College Chatbot...")
-    try:
-        chain = create_chain()
-        logger.info("Chatbot initialized successfully.")
-    except Exception:
-        logger.exception("Chatbot initialization failed.")
-        raise
-
-    yield
-
-    logger.info("Shutting down chatbot...")
-
+from backend.config import EMBEDDING_MODEL_NAME, GROQ_API_KEY, GROQ_MODEL, MANIFEST_PATH, SQLITE_DB_PATH
+from backend.ingestion.vector_store import VectorStoreManager
+from backend.rag.chain import CampusRAGChain
+from backend.structured.store import StructuredStore
 
 app = FastAPI(
-    title="CVR College Chatbot API",
-    lifespan=lifespan,
+    title="CVR College Student Query Assistant API",
+    version="2.0.0",
+    description="Routed Hybrid RAG (SQLite + ChromaDB + BM25 + Groq) for CVR College of Engineering",
 )
-
-
-# ── CORS Configuration ───────────────────────────────────────────────────────
-
-_default_origins = (
-    "http://localhost:5173,"
-    "http://localhost:5174,"
-    "http://localhost:5175,"
-    "http://localhost:3000"
-)
-allowed_origins = [
-    origin.strip()
-    for origin in os.getenv("CORS_ORIGINS", _default_origins).split(",")
-    if origin.strip()
-]
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=allowed_origins,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://localhost:5174",
+        "http://localhost:5175",
+        "http://127.0.0.1:5173",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
+_rag_chain: Optional[CampusRAGChain] = None
 
-# ── Request and Response Models ──────────────────────────────────────────────
+
+def get_chain() -> CampusRAGChain:
+    global _rag_chain
+    if _rag_chain is None:
+        _rag_chain = CampusRAGChain()
+    return _rag_chain
+
 
 class ChatRequest(BaseModel):
-    message: str = Field(..., description="User question")
-    session_id: str = Field(default="default", min_length=1, max_length=128)
+    message: str = Field(..., min_length=1, max_length=2000)
+    session_id: str = Field(default="default")
+    debug: bool = Field(default=False)
 
 
 class SourceItem(BaseModel):
@@ -93,62 +58,63 @@ class SourceItem(BaseModel):
 
 class ChatResponse(BaseModel):
     answer: str
-    sources: list[SourceItem] = Field(default_factory=list)
+    sources: List[SourceItem] = []
+    debug: Optional[Dict[str, Any]] = None
 
 
-# ── Endpoints ────────────────────────────────────────────────────────────────
-
-@app.post("/chat", response_model=ChatResponse)
-def chat(request: ChatRequest) -> ChatResponse:
-    """
-    Synchronous handler so blocking LLM/embedding I/O runs in FastAPI's
-    threadpool without stalling concurrent requests.
-    """
-    if chain is None:
-        raise HTTPException(status_code=503, detail="Chatbot not ready yet")
-
-    question = request.message.strip()
-    if not question:
-        raise HTTPException(status_code=400, detail="Message cannot be empty")
-
-    try:
-        response = chain.invoke(
-            {"question": question},
-            config={"configurable": {"session_id": request.session_id}},
-        )
-
-        raw_sources = response.get("sources", [])
-        sources = [
-            SourceItem(
-                source=str(item.get("source", "unknown")),
-                section=str(item.get("section", "")),
-            )
-            for item in raw_sources
-        ]
-
-        return ChatResponse(
-            answer=response["answer"],
-            sources=sources,
-        )
-
-    except Exception:
-        logger.exception("Chat processing failed for session '%s'", request.session_id)
-        raise HTTPException(
-            status_code=500,
-            detail="Unable to process your question. Please try again.",
-        )
-
-
-@app.delete("/chat/{session_id}")
-def reset_session(session_id: str) -> dict[str, str]:
-    """Clear stored conversation history for a given session_id."""
-    clear_session_history(session_id)
-    return {"status": "cleared", "session_id": session_id}
+class ReindexRequest(BaseModel):
+    force: bool = False
 
 
 @app.get("/health")
-def health() -> dict[str, object]:
+def health_check() -> Dict[str, Any]:
+    manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8")) if MANIFEST_PATH.exists() else None
     return {
         "status": "ok",
-        "chain_ready": chain is not None,
+        "embedding_model": EMBEDDING_MODEL_NAME,
+        "llm_model": GROQ_MODEL,
+        "groq_configured": bool(GROQ_API_KEY and GROQ_API_KEY != "your_groq_api_key_here"),
+        "vector_index": manifest,
+        "sqlite_ready": SQLITE_DB_PATH.exists(),
     }
+
+
+@app.post("/chat", response_model=ChatResponse)
+def chat(req: ChatRequest) -> ChatResponse:
+    try:
+        result = get_chain().answer(req.message.strip(), session_id=req.session_id)
+        return ChatResponse(
+            answer=result["answer"],
+            sources=[SourceItem(**s) for s in result["sources"]],
+            debug=result["debug"] if req.debug else None,
+        )
+    except Exception as exc:
+        logger.exception("Error in /chat endpoint")
+        raise HTTPException(status_code=500, detail=str(exc)) from exc
+
+
+@app.delete("/chat/{session_id}")
+def clear_chat(session_id: str) -> Dict[str, str]:
+    get_chain().clear_session(session_id)
+    return {"status": "cleared", "session_id": session_id}
+
+
+@app.post("/reindex")
+def reindex(req: ReindexRequest, x_admin_key: str = Header(default="")) -> Dict[str, Any]:
+    """Rebuild all indexes. Requires X-Admin-Key header matching ADMIN_SECRET env var."""
+    expected = os.getenv("ADMIN_SECRET", "")
+    if expected and x_admin_key != expected:
+        raise HTTPException(status_code=403, detail="Forbidden: invalid X-Admin-Key")
+    try:
+        vector_mgr = VectorStoreManager()
+        chunk_count = vector_mgr.build_index(force_reindex=req.force)
+        structured = StructuredStore()
+        table_counts = structured.build_all()
+        return {
+            "status": "reindexed",
+            "chunks": chunk_count,
+            "structured_tables": table_counts,
+        }
+    except Exception as exc:
+        logger.exception("Error in /chat endpoint")
+        raise HTTPException(status_code=500, detail=str(exc)) from exc

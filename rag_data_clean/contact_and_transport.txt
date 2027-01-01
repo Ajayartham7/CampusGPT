@@ -1,0 +1,46 @@
+SECTION: Contact Us, Directions, and Transport (Bus Routes)
+SOURCE: https://cvr.ac.in/home4/index.php/address, https://cvr.ac.in/home4/index.php/directions, https://cvr.ac.in/home4/index.php/buses
+EXTRACTED DATE: 2026-12-23
+
+=== COLLEGE CODE ===
+EAMCET / TGEAPCET Code: CVRH
+
+=== CAMPUS ADDRESS ===
+CVR College of Engineering
+Vastunagar, Mangalpalli (V), Ibrahimpatnam (M),
+Rangareddy (D), Telangana - 501 510
+Campus Phone: 08414 661 601
+
+=== CITY OFFICE ADDRESS ===
+#201 & 202, Ashoka Scintilla,
+Above Mebaz and opposite Malabar Gold & Diamonds,
+Himayat Nagar, Hyderabad, Telangana - 500 029
+City Office Mobile: 099598 34090 (Not for placements; for placements call 08414 661663)
+Landline: +91 84146 61602, 084146 61601
+
+=== EMAIL DIRECTORY ===
+- General Enquiries: principal@cvr.ac.in
+- Admissions Enquiries: snreddy@cvr.ac.in
+- Placements Enquiries: placement@cvr.ac.in (also placement.cvr@gmail.com)
+- Controller of Examinations: coe@cvr.ac.in
+- Director: director@cvr.ac.in
+- Dean Academics: dean.academics@cvr.ac.in
+- Dean Planning & Coordination: deanpnc@cvr.ac.in
+- Chairman: raghava@cvr.ac.in
+- Website Queries: web@cvr.ac.in
+
+=== DIRECTIONS ===
+Source: https://cvr.ac.in/home4/index.php/directions
+- Location: Mangalpalli - Pocharam BT Road, 2.7 km from the 24-km stone on the Hyderabad-Nagarjunasagar Highway.
+- Distance from Landmarks: 20 km from LB Nagar Ring Road; less than 6 km from the Outer Ring Road (ORR) Bonglur junction.
+
+=== PUBLIC TRANSPORT (RTC BUS ROUTES) ===
+- RTC Bus Route No. 277: From Koti / MGBS (alight at Mangalpalli stop)
+- RTC Bus Route No. 279: From JBS, Secunderabad (alight at Mangalpalli stop)
+
+=== COLLEGE BUS TRANSPORT ===
+Source: https://cvr.ac.in/home4/index.php/buses
+- Fleet Coverage: Operates 54 exclusive college bus routes connecting localities across the Twin Cities (Hyderabad and Secunderabad) to the campus. (Note: Routes may be revised from time to time.)
+- Late Bus Timings: Up to 6:00 PM for Library users and up to 6:30 PM for Sports participants on working days.
+- Transportation In-Charge: Mr. Y. Krishna
+- Transport Contact Numbers: 9849028147, 8523028147

@@ -1,0 +1,81 @@
+SECTION: Student Life, Arts & Culture, Clubs, and Professional Chapters
+SOURCE: https://cvr.ac.in/home4/index.php/more/art-culture-clubs, cea, csi, ici-students-chapter, ieee-student-branch, nss-introduction, https://cvrcoe.in/gdsc
+EXTRACTED DATE: 2026-12-23
+
+=== ARTS AND CULTURE CLUBS ===
+Source: https://cvr.ac.in/home4/index.php/more/art-culture-clubs
+1. Rangmanch - Theatre Club
+2. Kalakriti - Art Club
+3. Literary and Debate Club
+4. Eloquent - Storytelling and Public Speaking Club
+5. Shared Shelf - Book Reading Club
+6. Writer's Space - Magazine Club
+7. Soul Stepperz - Dance Club
+8. Cadenza - Music Club
+
+=== 1. CEA - CIVIL ENGINEERING ASSOCIATION (AY 2024-25) ===
+Source: https://cvr.ac.in/home4/index.php/civil/cea
+Purpose: Organizes Guest Lectures/Webinars, Workshops, Technical Quizzes, Model Making Contests, and Field Visits.
+Faculty Advisors: Dr. Chava Venkatesh (Assistant Professor), Mr. B. Jagadeesh (Assistant Professor).
+Key Office Bearers (2024-25):
+- President: R Aditya Kalyan (21B81A0102)
+- Vice-President: V Rachana Reddy (21B81A0133)
+- General Secretaries: S. Rakesh (21B81A0135), N Sahithi (22B81A0124), N Ganesh Naik (23B81D2008), O. Sai Rachana (21B81A0143)
+- Treasurers: N Neha (22B81D2004), D. Yashwanth (21B81A0160)
+- Joint Secretaries: N Anil (22B81A0104), J Ganesh (21B81A0113), K Likhi Vakula (23B81A0111), G. Chandini (21B81A0108)
+- Logistics: A Venkat Yuvan Kumar, K Bharath Kumar, P. Lahari
+- Graphic Designing: N Umesh Chandra Naik, S Rahul Reddy, Sreeja Reddy
+- Social Media: K Akshay Kumar, N. Srija, Sathwik Suthari
+- Documentation: Gundelli Sandhya, K Ruchira Reddy, Zoha Taneen, K Shrujal
+- Photography: Bharath Simha Reddy, M Siddartha Reddy
+- Executive Members: Epuri Ritika, M Manish Reddy, P Srinivasulu
+
+=== 2. CSI - COMPUTER SOCIETY OF INDIA STUDENT BRANCH ===
+Source: https://cvr.ac.in/home4/index.php/more/chapters/csi
+Started at CVR: November 9, 2015
+Counselor: Dr. R. K. Selvakumar, Professor, CSE
+Executive Board:
+- Chairman: Bhanu Teja Pokala (III-year IT)
+- Vice Chairman: K Sai Sreeja (II-year CSE)
+- Secretary: Abhijith Pandiri (III-year CSE)
+- Joint Secretary: Kotha Shravya Yadav (II-year CSE AIML)
+- Treasurer: V. Vathsal (III-year CSIT)
+- Executive Members: Dontha Venkat Sa, CH Srithika Reddy, Punna Amarendar, Akshay Rairao, Dannram Manasa, Arza Srivibha, Belde Nithya Sri, Pallapu Akshaya, Donthoju Ananya, V Sai Teja, Yanala Sanjay Reddy, Banala Varun Reddy.
+
+=== 3. GDG ON CAMPUS CVR (GOOGLE DEVELOPER GROUPS / GDSC) ===
+Source: https://cvrcoe.in/gdsc
+Overview: Student-led developer community supported by Google, bridging academic learning and real-world technology through hands-on workshops, training, events, talks, and meetups (Connect, Learn, Grow).
+Latest Flagship Event: CodeNyx Hackathon (March 30-31, 2026) - 36-hour hackathon organized by GDG on Campus CVR College of Engineering.
+
+=== 4. ICI - INDIAN CONCRETE INSTITUTE STUDENTS CHAPTER ===
+Source: https://cvr.ac.in/home4/index.php/civil/ici-students-chapter
+Note: Embedded PDF file on website: https://cvr.ac.in/home4/files/civil/2.%20ICI%20Student%20Chapter_Website%20data_2024-2025.pdf
+
+=== 5. IEEE CVRCE STUDENT BRANCH (STB64251) ===
+Source: https://cvr.ac.in/home4/index.php/ieee-student-branch
+Formed: 2005 (re-initiated in 2012).
+Women in Engineering Affinity Group (WIE AG): Inaugurated May 5, 2014.
+Technical Society Chapters (8 Chapters):
+1. Computer Society (SBC64251, COM19)
+2. Sensors Council (SBC64251C, SEN39)
+3. Nanotechnology Council (SBC64251A, NANO42)
+4. Power & Energy Society - PES (SBC64251B, PE31)
+5. Women in Engineering - WIE (SBA64251)
+6. Communications Society (SBC64251D, C16)
+7. Geoscience and Remote Sensing Society - GRSS (SBC64251E, GRS29) - approved in 2025
+8. Circuits and Systems Society - CAS (SBC64251F, CAS04) - approved in 2025
+Counsellor: Dr. R. Naveena Bhargavi
+Emails: rn.bhargavi@cvr.ac.in, ieee@cvr.ac.in
+Social: https://www.linkedin.com/in/ieee-cvrce-sb/ | https://www.instagram.com/ieee.cvr/
+
+=== 6. NSS - NATIONAL SERVICE SCHEME ===
+Source: https://cvr.ac.in/home4/index.php/nss-introduction
+Motto: "Not Me But You"
+NSS Day: Formally launched September 24, 1969.
+Logo: Based on the Konark Sun Temple Rath wheel (Odisha). Navy blue represents welfare of mankind; red signifies high spirit, energy, and liveliness.
+Core Objectives: Community understanding and service, social and civic responsibility, practical problem solving, group living, leadership, disaster response, and national integration.
+
+=== 7. MAJOR CAMPUS EVENTS (2026) ===
+- Graduation Day 2026: July 17, 2026. Chief Guest: Dr. Subba Rao Pavuluri (CMD, Ananth Technologies Pvt. Ltd.). Guest of Honor: Prof. Ramesh Loganathan (IIIT Hyderabad).
+- Ciencia 2K26: Annual technical fest.
+- EPL-9: Registration Form and Circular featured on homepage.

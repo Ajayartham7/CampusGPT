@@ -1,0 +1,67 @@
+SECTION: Academics
+SOURCE: https://cvr.ac.in/home4/index.php/courses-offered, https://cvr.ac.in/home4/index.php/admissions, https://cvr.ac.in/home4/index.php/examination-branch, https://cvr.ac.in/home4/index.php/academic-calendars
+EXTRACTED DATE: 2026-12-23
+
+=== COURSES OFFERED (ACADEMIC YEAR 2026-27) ===
+Source: https://cvr.ac.in/home4/index.php/courses-offered
+
+B.Tech. Programmes (12 Specialisations, Total Annual Intake: 2,040 seats):
+- Civil Engineering: 60 seats
+- Computer Science and Business Systems (CSBS): 60 seats
+- Computer Science and Engineering (CSE): 720 seats
+- Computer Science and Engineering (AI & ML): 240 seats
+- Computer Science and Engineering (Data Science): 240 seats
+- Computer Science and Engineering (Cyber Security): 180 seats
+- Electronics and Communication Engineering (ECE): 120 seats
+- Electronics Engineering (VLSI Design & Technology): 60 seats
+- Electrical and Electronics Engineering (EEE): 60 seats
+- Electronics and Instrumentation Engineering (EIE): 60 seats
+- Information Technology (IT): 180 seats
+- Mechanical Engineering: 60 seats
+
+B.Tech. with Minor Degree:
+- Offered starting from the 3rd year (160 credits for Major + 18 credits for Minor).
+- Available Minor Specialisations: AI & ML, Cyber Security, Data Science, and IoT.
+- Note: Homepage also highlights B.Tech. Minor Programs for Civil, EEE, EIE, and Mechanical students.
+
+M.Tech. Programmes (6 Specialisations, Total Annual Intake: 108 seats):
+- Artificial Intelligence: 18 seats
+- Data Sciences: 18 seats
+- Electrical Power Engineering: 18 seats
+- Embedded Systems: 18 seats
+- Structural Engineering: 18 seats
+- VLSI Design: 18 seats
+
+Ph.D. Programmes:
+- Offered in the Research Centres of CSE and ECE.
+- Scholars are selected and allotted by the affiliating university (JNTUH).
+
+=== ADMISSIONS (CATEGORY A & B) ===
+Source: https://cvr.ac.in/home4/index.php/admissions
+
+- Category A Admissions: Conducted through Telangana State counselling; applicants are directed to visit tgeapcet.nic.in.
+- Category B Admissions: Category B Admissions 2026 are published on the admissions page with links to the Category B Notification and Category B Application Form.
+- Governing Order: Admissions process is conducted as per GO MS 74.
+- Admissions Enquiries Email: snreddy@cvr.ac.in
+- EAMCET / TGEAPCET College Code: CVRH
+- Fee Payment: Online Fee Payment Portal and Fee Payment Notifications (including Tuition Fee Notification for the 2026-27 admitted batch) are linked from the homepage.
+
+=== EXAMINATION BRANCH ===
+Source: https://cvr.ac.in/home4/index.php/examination-branch
+
+Overview:
+The Examination Branch is equipped with modern facilities and experienced staff for conducting examinations and publishing results. Key operational features include monitored spot valuation, encrypted data storage and backup, and security features on issued certificates.
+
+Controller of Examinations:
+- Name: Dr. S. Venkateshwarlu, Professor, EEE Department
+- Email: coe@cvr.ac.in
+
+Regulations Referenced in 2026 Exam Notifications:
+- R25 (2025 and 2026 admitted batches)
+- R22 (2022 to 2024 admitted batches)
+- R18 and R15 (supplementary examinations for earlier batches)
+
+=== ACADEMIC CALENDARS, SYLLABUSES, AND STUDENT PORTALS ===
+- Academic Calendars (https://cvr.ac.in/home4/index.php/academic-calendars): Currently renders empty on the main website with no text or links.
+- Other Academics Menu Sections: Syllabuses, Student Feedback, Results.
+- Institute Learning Management System (ILMS): Accessible via the homepage ILMS login link.

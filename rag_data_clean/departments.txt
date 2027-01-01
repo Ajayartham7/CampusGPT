@@ -1,0 +1,109 @@
+SECTION: Departments (Infrastructure, Labs, Equipment, Vision, Activities)
+SOURCE: https://cvr.ac.in/ and departmental pages on cvr.ac.in
+EXTRACTED DATE: 2026-12-23
+
+=== LIST OF ALL 11 DEPARTMENTS ===
+1. Civil Engineering (Civil)
+2. Computer Science and Engineering (CSE)
+3. Computer Science and Engineering - Artificial Intelligence & Machine Learning (CSE AI&ML)
+4. Computer Science and Engineering - Cyber Security (CSE CS)
+5. Computer Science and Engineering - Data Science (CSE DS)
+6. Electronics and Communication Engineering (ECE)
+7. Electrical and Electronics Engineering (EEE)
+8. Electronics and Instrumentation Engineering (EIE)
+9. Humanities and Sciences (H&S)
+10. Information Technology (IT)
+11. Mechanical Engineering (Mechanical)
+
+=== DEPARTMENT OF CIVIL ENGINEERING ===
+Source: https://cvr.ac.in/home4/index.php/cse-sp-1711394427/csefaculty/11-infrastructure/infrastructure/139-civilinfra
+
+Laboratories (10 Labs) and Equipment:
+1. Strength of Materials Lab: Universal Testing Machine, Compression Testing Machine, Torsion Testing Machine, Impact Testing Machine, Brinell & Rockwell Hardness Testing Machine, Spring Testing Machine, Deflection of Beams Apparatus.
+2. Surveying Lab: Total Stations, Hand Held GPS, Theodolites, Plane Tables, Tacheometers, Auto Levels, Compasses (Trough, Prismatic & Surveyor), Digital Planimeter, Optical Squares.
+3. Engineering Geology Lab: Minerals, Rocks, Fossils, Geological Models, Geological Maps.
+4. Geotechnical Engineering Lab: Triaxial Shear Test Apparatus, Direct Shear Test Apparatus, Automatic Compactor, Consolidation Test Apparatus, CBR Test Apparatus, Permeability Test Apparatus, UC Test Apparatus, Vane Shear Test Apparatus, Proctor Compaction Test Apparatus, Field Density Apparatus, Hydrometer Analysis, Specific Gravity of Soil, Atterberg Limit Tests, Sieve Shaker, Ovens.
+5. Fluid Mechanics & Hydraulic Machines Lab: Pelton Turbine, Francis Turbine, Orificemeter & Venturimeter, Reciprocating/Centrifugal/Multistage Centrifugal Pumps, Bernoulli's Apparatus, Metacentric Height Apparatus, Impact of Jet on Vanes, Pipe Friction Apparatus, Hydraulic Jump Apparatus, Rectangular & V-Notch Apparatus.
+6. Cement & Concrete Lab: Computerised Compression Testing Machine (3000kN), Compaction Factor Apparatus, Consistometer, Concrete Mixer (40L), Vibrating Table, Cement Mortar Mixing Apparatus, Sieve Shaker, Blaine's Air Permeability Apparatus, Le-Chatelier Apparatus, Vicat Apparatus, Slump Cone, Weighing Balance (100kg).
+7. Highway Material Testing Lab: Los Angeles Abrasion Machine, Deval's Attrition Machine, Bitumen Ductility Apparatus, Centrifuge Extractor, Bitumen Penetration Apparatus, Softening Point, Flash and Fire Point, Aggregate Impact & Crushing Apparatus, Pycnometer, Water Bath, Hot Air Oven.
+8. Environmental Engineering Lab: UV-Visible Spectrophotometer, Turbidity Meter, pH Meter, Conductivity Meter, BOD Incubator, COD Digester, Magnetic Stirrer, Jar Test Apparatus, Distilled Water Still, Hot Air Oven, DO Analyser.
+9. Computer Aided Drafting Lab: AutoCAD 2016, ETABS, SAP.
+10. Structural Engineering Lab: Concrete Permeability Apparatus, Pundit Lab+ (UV-Pulse Velocity Apparatus), Rebound Hammer (Schmidt), Accelerated Curing Tank, Self Compacting Concrete Apparatus, V-Funnel, L-Box, U-Box, J-Ring, Flow Table.
+
+=== DEPARTMENT OF CSE (AI&ML, CYBER SECURITY, DATA SCIENCE) INFRASTRUCTURE ===
+Source: https://cvr.ac.in/home4/index.php/cse-cs/infrastructure
+- Labs: 6 B.Tech. Labs with high-end systems.
+- Equipment: Acer and Lenovo dual core, i3, and i5 desktops with LED monitors; access to major cloud service providers (including AWS EC2 and Microsoft Azure); LCD projectors; HP LaserJet printers.
+- Software: All Microsoft software (Microsoft Imagine subscription), all Oracle software (Oracle Academy membership), and various flavors of Linux.
+
+=== DEPARTMENT OF ELECTRONICS AND COMMUNICATION ENGINEERING (ECE) ===
+Sources: https://cvr.ac.in/home4/index.php/ece-sp-34916965/vision-a-mission, https://cvr.ac.in/home4/index.php/labs/ece, https://ece.cvr.ac.in/contact-us/, https://ece.cvr.ac.in/computational-facilities/
+
+Head of Department: Dr. P. Srinivasa Rao, Professor & Head of Department
+Phone: 08414-661660 (also listed: 08414-252222, 252369)
+Email: hodece@cvr.ac.in, hod.ece@cvr.ac.in
+
+Vision:
+To be a Center of Excellence in Education, Research, and Innovation in Electronics and Communication Engineering, in service of society.
+
+Mission:
+- Provide a conducive environment for students to become technically competent, socially responsible, and ethical professionals.
+- Continuously improve and impart quality education with an emphasis on contemporary technologies.
+- Inspire students and teachers towards innovative and collaborative research satisfying technological needs of society.
+- Encourage faculty members to improve their competence.
+
+UG Labs: Electronic Circuits Lab I & II, Basic Simulation Lab, Digital Logic Design Lab, Linear IC Applications Lab, Analog Communications Lab, Digital Communications Lab, Digital Signal Processing Lab, Microcontrollers Lab, Microwave Engineering Lab, VLSI System Design Lab, Research Centre, Design Lab, Project Lab.
+PG Labs: RTL Simulation and Synthesis with PLDs Lab, VLSI Physical Design Lab, Analog and Digital CMOS VLSI Design Lab, VLSI Design Verification and Testing Lab, Embedded Programming Lab, Operating Systems Lab, Programmable SOC Lab, Advanced Microcontroller Lab.
+Software: MATLAB (licensed), Multisim 14.0 (NI), Xilinx ISE 12.4 & System Edition (licensed), Cadence Tools (licensed), CST Studio Suite, CHAMP, Network Simulator, LabVIEW, PSOC, Keil IDE (8051 & ARM), Intel tools.
+Major Equipment Highlights: Regulated power supplies, Function/DDS generators (up to 20 MHz), CROs & DSOs (up to 50 MHz), Spectrum Analyzers (0-1050 MHz), Vector Network Analyzer (3.6 GHz), Reflex Klystron & Gunn Oscillator Microwave Benches, TI DSP kits, Spartan-3 FPGA kits, 8086/8051/LPC-2148 ARM7 boards, Arduino Uno, Raspberry Pi 3B & 4 kits, NI MyRIO-1900, USRP Software Defined Radio.
+Other Facilities: Department Library, Computer Centre, Seminar Hall, Conference Room.
+Clubs: IEEE, IETE, Technolites.
+
+=== DEPARTMENT OF ELECTRICAL AND ELECTRONICS ENGINEERING (EEE) ===
+Sources: https://cvr.ac.in/home4/index.php/eee-sp-870859316/vision-a-mission, https://cvr.ac.in/home4/index.php/eee-aicte-vaani-event-july-2025
+
+Head of Department: Dr. G. Sree Lakshmi, Professor & Head
+Vision: To emerge as a premier centre in Electrical and Electronics Engineering with scientific quest and focusing on social responsibilities and professional ethics.
+Mission:
+- M1: Provide a well-balanced academic curriculum preparing graduates for research, higher studies, and core sector careers.
+- M2: Provide state-of-the-art laboratories with modern equipment for practical exposure.
+- M3: Ensure employability in industry with professional ethics.
+- M4: Promote research culture and social responsibility in power and energy conservation.
+- M5: Enhance research quest among faculty and students through real-time projects.
+
+Notable Department Faculty (from AICTE-VAANI July 2025 Workshop):
+Dr. G. Sree Lakshmi (HoD), Dr. S. Venkateshwarlu (Professor), Dr. K. Shashidhar Reddy (Professor), Dr. Ch. Lokeshwar Reddy (Professor), Dr. M. Lakshmi Swarupa, Mrs. Ch. Shravani, Dr. A. S. S. Murugan, Dr. D. Obulesu, Mr. G. Manohar, Dr. R. Naveena Bhargavi, Mr. P. Rajesh Kumar, Mr. P. Vinodh Kumar, Mr. Rajib Kumar Kar, Ms. V. Vimala Devi, Mr. G. Janardhan, Mrs. M. Rajitha, Dr. K. S. V. Phani Kumar, Mr. R. Harsha Vardhan, Mrs. G. Divya, Dr. V. Swarna Rekha, Mr. Manoj Samal.
+
+=== DEPARTMENT OF HUMANITIES AND SCIENCES (H&S) ===
+Source: https://cvr.ac.in/home4/index.php/has/hnsinfra
+Labs: English Language and Communication Skills (ELCS) Labs, Physics Labs, Chemistry Labs, Centre for Nanotechnology Materials Research Laboratory, Department Library.
+Equipment highlights: Spectrometers, Hall effect setup, four-probe resistance setup, hysteresis loop tracer, conductivity meter, potentiometer, Redwood viscometer, ultrasonic probe sonicator, muffle furnaces, pellet press, 6.5-digit precision multimeter, autoclave reactor.
+ELCS Software: K-VAN (CALL+ICS), English Grammar in Use, Libre Office, Cambridge Advanced Learner's Dictionary, Cambridge English Pronunciation Dictionary.
+
+=== DEPARTMENT OF INFORMATION TECHNOLOGY (IT) ===
+Source: https://cvr.ac.in/home4/index.php/cse-sp-1711394427/csefaculty/13-notes/notes/316-it
+Email: it@cvr.ac.in
+Overview: Started in 2001 (60 initial intake; 180 seats in AY 2026-27 per Courses Offered). Accredited by NBA. Handles IT curriculum plus first-year DBMS, C & Data Structures, and IT Workshop lab across branches. Three departmental labs with 75 systems each.
+Faculty listed on archival page: Dr. Bipin Behari Jayasingh (HoD), Dr. R. Seetharamaiah, Prof. U.V. Ramana Sarma.
+
+=== DEPARTMENT OF MECHANICAL ENGINEERING ===
+Sources: https://cvr.ac.in/home4/index.php/mech/student-activities, https://mech.cvr.ac.in/?p=66
+Facilities Count (mech.cvr.ac.in):
+- Class Rooms: 05
+- Tutorial Rooms: 02
+- Faculty Rooms: 02
+- Labs for UG Programme: 09
+- Project Lab: 01
+- Labs for Research: 01
+- Department Library: 01
+- Seminar Halls: 01
+- Computers: 50
+- Printers: 04
+
+Recent Events (2025):
+- 4th International Conference & Exposition on Materials, Manufacturing and Modelling Techniques (ICE3MT2025), 24-25 Oct 2025.
+- Skill Development Program on Fundamental AutoCAD Training (18-22 Aug 2025).
+- Value Added Course on MATLAB Basics for Mechanical Engineers (20 Jun - 17 Oct 2025).
+- Expert Lecture on Microstructural Elemental Analysis of Metal Matrix Composites by Prof. R. Arockia Kumar, NIT Warangal (07 Jan 2025).
+
+MEKNOVATES (Mechanical Engineering Students Association): Formed in 2016 to promote technical projects, Baja/Supra SAE challenges, robotics, CAD modelling (SolidWorks, CATIA, AutoCAD, Fusion 360), industrial visits, and alumni mentoring.

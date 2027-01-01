@@ -1,0 +1,204 @@
+SECTION: Timetable for B.Tech IV Year - II Semester (AY 2026-27), Department of CSE (Data Science)
+SOURCE: CVR College of Engineering - Internal Timetable Document
+EXTRACTED DATE: 2026-12-23
+
+=== TIMETABLE OVERVIEW ===
+Department: Computer Science and Engineering (Data Science)
+Year: IV (Fourth Year)
+Semester: II (Second Semester)
+Academic Year: 2026-27
+Sections: IV CSD-A, IV CSD-B, IV CSD-C
+Time Table Incharge: Mrs. E. Nitiya
+HoD of CSE (DS): Dr. S.V. Suryanarayana
+SSD (Schedule Start Date): 11/11/2026
+
+=== TIME SLOTS ===
+Slot I   : 09:00 AM - 10:00 AM
+Slot II  : 10:00 AM - 11:00 AM
+BREAK    : 11:00 AM - 11:10 AM
+Slot III : 11:10 AM - 12:10 PM
+LUNCH    : 12:10 PM - 12:55 PM
+Slot IV  : 12:55 PM - 01:55 PM
+Slot V   : 01:55 PM - 02:55 PM
+Slot VI  : 02:55 PM - 03:55 PM
+
+=== SUBJECTS AND FACULTY ===
+Subject: Social Network Analysis (SNA)
+Type: Professional Elective IV (PE-IV) | Theory
+Faculty A: Dr. Annapurna Gummadi
+Faculty B: Dr. A. Srinivasa Reddy
+Faculty C: Mr. V. Ramesh
+
+Subject: Professional Elective V (PE-V) - Design Patterns (DP)
+Type: Theory
+Faculty A (Section-1, PG-101): Dr. B. Rama Krishna
+Faculty B (Section-2, PG-103): Mr. Yaseen Pasha
+Faculty C: Mr. Yaseen Pasha
+
+Subject: Professional Elective V (PE-V) - Information Retrieval Systems (IRS)
+Type: Theory
+Faculty (All Sections): Dr. Afreen Fatima Mohammed | Room: PG-219
+
+Subject: OE/Project Work Stage-II
+Type: Open Elective / Project Practical
+Slot: III (11:10 AM - 12:10 PM) on Monday, Tuesday, Wednesday
+
+Subject: Project Work Stage-II
+Type: Project Work Practical
+Slots: IV, V, VI (12:55 PM - 03:55 PM) on Monday, Tuesday, Wednesday
+Also: Full day on Thursday and Friday
+
+=== OPEN ELECTIVE II (OE-II) OPTIONS ===
+1. Environmental Pollution and Control (CE) | Faculty: Dr. Veera Brahman | Room: AC 41 (Civil Engg Lab)
+2. Basics of Financial Services and Markets (H&S) | Faculty: Mr. Sivanagaraju | Room: 103 (PG Block)
+3. Fundamental Concepts of Psychology (H&S) | Faculty: Dr. N. Sreenivas | Room: 210 (MB Block)
+4. Fundamentals of Marketing (H&S) | Faculty: Dr. Gnaneshwar Koorella | Room: 101 (CM Block)
+5. Nutrition and Dietetics (H&S) | Faculty: Dr. T. Raghavendra | Room: 321 (MB Block)
+6. Project Management (H&S) | Faculty: Dr. S. Lalitha | Room: 417 (PG Block)
+
+=== SECTION: IV CSD-A ===
+Class Incharge: Dr. Annapurna Gummadi
+Room: PG-101
+No: PG-101
+SSD: 11/11/2026
+
+Monday:
+  Slot I   (09:00-10:00): SNA (Social Network Analysis) | Dr. Annapurna Gummadi | PG-101
+  Slot II  (10:00-11:00): PE-V (Design Patterns) | Dr. B. Rama Krishna | PG-101
+  Slot III (11:10-12:10): OE/Project Work Stage-II | Mr. N. Suman | MB-327
+  Slot IV  (12:55-13:55): Project Work Stage-II | Mrs. A. Srichandana | PG-303
+  Slot V   (13:55-14:55): Project Work Stage-II | Mrs. A. Srichandana | PG-303
+  Slot VI  (14:55-15:55): Project Work Stage-II | Mrs. A. Srichandana | PG-303
+
+Tuesday:
+  Slot I   (09:00-10:00): PE-V (Design Patterns) | Dr. B. Rama Krishna | PG-101
+  Slot II  (10:00-11:00): SNA (Social Network Analysis) | Dr. Annapurna Gummadi | PG-101
+  Slot III (11:10-12:10): OE/Project Work Stage-II | Mrs. Vineela Krishna | MB-327
+  Slot IV  (12:55-13:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot V   (13:55-14:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot VI  (14:55-15:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+
+Wednesday:
+  Slot I   (09:00-10:00): SNA (Social Network Analysis) | Dr. Annapurna Gummadi | PG-101
+  Slot II  (10:00-11:00): PE-V (Design Patterns) | Dr. B. Rama Krishna | PG-101
+  Slot III (11:10-12:10): OE/Project Work Stage-II | Ms. Prasanna Lakshmi | MB-327
+  Slot IV  (12:55-13:55): Project Work Stage-II | Mrs. Vineela Krishna | PG-303
+  Slot V   (13:55-14:55): Project Work Stage-II | Mrs. Vineela Krishna | PG-303
+  Slot VI  (14:55-15:55): Project Work Stage-II | Mrs. Vineela Krishna | PG-303
+
+Thursday:
+  Slot I   (09:00-10:00): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot II  (10:00-11:00): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot III (11:10-12:10): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot IV  (12:55-13:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot V   (13:55-14:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot VI  (14:55-15:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+
+Friday:
+  Slot I   (09:00-10:00): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot II  (10:00-11:00): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot III (11:10-12:10): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot IV  (12:55-13:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot V   (13:55-14:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+  Slot VI  (14:55-15:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-303
+
+Saturday:
+  No classes scheduled.
+
+=== SECTION: IV CSD-B ===
+Class Incharge: Dr. A. Srinivasa Reddy
+Room: PG-103
+No: PG-103
+SSD: 11/11/2026
+
+Monday:
+  Slot I   (09:00-10:00): SNA (Social Network Analysis) | Dr. A. Srinivasa Reddy | PG-103
+  Slot II  (10:00-11:00): PE-V (Design Patterns) | Mr. Yaseen Pasha | PG-103
+  Slot III (11:10-12:10): OE/Project Work Stage-II | Mr. V. Ramesh | PG-219
+  Slot IV  (12:55-13:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-422
+  Slot V   (13:55-14:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-422
+  Slot VI  (14:55-15:55): Project Work Stage-II | Dr. Annapurna Gummadi | PG-422
+
+Tuesday:
+  Slot I   (09:00-10:00): PE-V (Design Patterns) | Mr. Yaseen Pasha | PG-103
+  Slot II  (10:00-11:00): SNA (Social Network Analysis) | Dr. A. Srinivasa Reddy | PG-103
+  Slot III (11:10-12:10): OE/Project Work Stage-II | Mrs. T. Ramya | PG-219
+  Slot IV  (12:55-13:55): Project Work Stage-II | Mrs. A. Srichandana | PG-422
+  Slot V   (13:55-14:55): Project Work Stage-II | Mrs. A. Srichandana | PG-422
+  Slot VI  (14:55-15:55): Project Work Stage-II | Mrs. A. Srichandana | PG-422
+
+Wednesday:
+  Slot I   (09:00-10:00): SNA (Social Network Analysis) | Dr. A. Srinivasa Reddy | PG-103
+  Slot II  (10:00-11:00): PE-V (Design Patterns) | Mr. Yaseen Pasha | PG-103
+  Slot III (11:10-12:10): OE/Project Work Stage-II | Mrs. A. Srichandana | PG-219
+  Slot IV  (12:55-13:55): Project Work Stage-II | Mr. Yaseen Pasha | PG-422
+  Slot V   (13:55-14:55): Project Work Stage-II | Mr. Yaseen Pasha | PG-422
+  Slot VI  (14:55-15:55): Project Work Stage-II | Mr. Yaseen Pasha | PG-422
+
+Thursday:
+  Slot I   (09:00-10:00): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot II  (10:00-11:00): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot III (11:10-12:10): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot IV  (12:55-13:55): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot V   (13:55-14:55): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot VI  (14:55-15:55): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+
+Friday:
+  Slot I   (09:00-10:00): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot II  (10:00-11:00): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot III (11:10-12:10): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot IV  (12:55-13:55): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot V   (13:55-14:55): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+  Slot VI  (14:55-15:55): Project Work Stage-II | Dr. A. Srinivasa Reddy | PG-422
+
+Saturday:
+  No classes scheduled.
+
+=== SECTION: IV CSD-C ===
+Class Incharge: Mr. V. Ramesh
+Room: PG-219
+No: PG-219
+SSD: 11/11/2026
+
+Monday:
+  Slot I   (09:00-10:00): SNA (Social Network Analysis) | Mr. V. Ramesh | PG-219
+  Slot II  (10:00-11:00): PE-V (Design Patterns) | Mr. Yaseen Pasha | PG-219
+  Slot III (11:10-12:10): OE/Project Work Stage-II | Mrs. P. Nagarani | PG-211
+  Slot IV  (12:55-13:55): Project Work Stage-II | Mr. Yaseen Pasha | PG-211
+  Slot V   (13:55-14:55): Project Work Stage-II | Mr. Yaseen Pasha | PG-211
+  Slot VI  (14:55-15:55): Project Work Stage-II | Mr. Yaseen Pasha | PG-211
+
+Tuesday:
+  Slot I   (09:00-10:00): PE-V (Design Patterns) | Mr. Yaseen Pasha | PG-219
+  Slot II  (10:00-11:00): SNA (Social Network Analysis) | Mr. V. Ramesh | PG-219
+  Slot III (11:10-12:10): OE/Project Work Stage-II | Mr. Yaseen Pasha | PG-211
+  Slot IV  (12:55-13:55): Project Work Stage-II | Mr. N. Suman | PG-211
+  Slot V   (13:55-14:55): Project Work Stage-II | Mr. N. Suman | PG-211
+  Slot VI  (14:55-15:55): Project Work Stage-II | Mr. N. Suman | PG-211
+
+Wednesday:
+  Slot I   (09:00-10:00): SNA (Social Network Analysis) | Mr. V. Ramesh | PG-219
+  Slot II  (10:00-11:00): PE-V (Design Patterns) | Mr. Yaseen Pasha | PG-219
+  Slot III (11:10-12:10): OE/Project Work Stage-II | Dr. Annapurna Gummadi | PG-211
+  Slot IV  (12:55-13:55): Project Work Stage-II | Mrs. P. Nagarani | PG-211
+  Slot V   (13:55-14:55): Project Work Stage-II | Mrs. P. Nagarani | PG-211
+  Slot VI  (14:55-15:55): Project Work Stage-II | Mrs. P. Nagarani | PG-211
+
+Thursday:
+  Slot I   (09:00-10:00): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot II  (10:00-11:00): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot III (11:10-12:10): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot IV  (12:55-13:55): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot V   (13:55-14:55): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot VI  (14:55-15:55): Project Work Stage-II | Mr. V. Ramesh | PG-211
+
+Friday:
+  Slot I   (09:00-10:00): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot II  (10:00-11:00): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot III (11:10-12:10): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot IV  (12:55-13:55): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot V   (13:55-14:55): Project Work Stage-II | Mr. V. Ramesh | PG-211
+  Slot VI  (14:55-15:55): Project Work Stage-II | Mr. V. Ramesh | PG-211
+
+Saturday:
+  No classes scheduled.

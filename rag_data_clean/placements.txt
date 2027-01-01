@@ -1,0 +1,249 @@
+SECTION: Placements (Multi-Year Complete Data)
+SOURCE: https://cvr.ac.in/home4/index.php/placements-2026, placements-2025, placements-2024, placements-2023, placements-2022, placements-2019, placements-2017, placements-2014, placements-2013
+EXTRACTED DATE: 2026-12-23
+
+=== PLACEMENT OFFICE CONTACT ===
+Career Development Centre (CDC)
+Head: Ms. Vijaya Mair, Dean - CDC & IIR
+Mobile: +91 9849877494
+Landline: 08414 661 663
+Emails: placement@cvr.ac.in, placement.cvr@gmail.com
+
+=== PLACEMENTS 2026 (ACADEMIC YEAR 2025-26, DATA AS OF 21/05/2026) ===
+Total Placements: 1,305 (some results and internship conversions awaited)
+Companies Visited: 90+
+Highest Package: Rs. 55,00,000 (Google)
+High-Salary Highlights: ~175 students received high-salary offers; ~375 offers above Rs. 6 Lakhs.
+
+Top Recruiters by Salary (2025-26):
+- Google: 1 | Rs. 55,00,000 | Internship Rs. 1,35,000/mo (3 mos)
+- ServiceNow: 1 | Rs. 46,32,000 | Internship Rs. 89,000/mo (2 mos)
+- Amazon (Amazon Future Engineer): 4 | Rs. 42,00,000 | Internship Rs. 70,000/mo (2 mos)
+- Commvault: 5 | Rs. 32,99,000 | Internship Rs. 50,000/mo (9 mos)
+- Trilogy Innovations: 1 | Rs. 32,00,000 | Internship Rs. 75,000/mo (6 mos)
+- Hashira (Catalog): 2 | Rs. 25,00,000
+- Silicon Labs: 2 | Rs. 23,25,657
+- Walmart: 1 | Rs. 22,60,000
+- J.P. Morgan: 6 | Rs. 19,75,000
+- Oracle: 7 | Rs. 15,13,234
+- Electronic Arts: 1 | Rs. 15,00,000
+- OpenText (H): 2 | Rs. 15,00,000
+- OpenText (Regular): 6 | Rs. 13,25,000
+
+Top Volume Recruiters (2025-26):
+- Infosys-SE: 362 | Rs. 3,60,000
+- Infosys Specialist Programmer L1: 6 | Rs. 10,00,000
+- Infosys-DSE: 3 | Rs. 6,25,000
+- Cognizant-GenC: 158 | Rs. 4,01,988
+- Cognizant-GenC Next: 18 | Rs. 5,40,992
+- Accenture_AASE: 156 | Rs. 6,50,000
+- Accenture_ASE: 42 | Rs. 4,50,000
+- Capgemini (A): 104 | Rs. 5,75,000
+- Capgemini (SA): 1 | Rs. 7,50,000
+- HCL Tech: 51 | Rs. 4,50,000
+- Global Logic: 38 | Rs. 5,65,688
+- TCS Digital: 25 | Rs. 7,09,380
+- TCS ASE: 15 | Rs. 3,46,227
+- TCS Prime: 5 | Rs. 9,09,360
+- TCS Snow: 2 | Rs. 3,46,227
+- Celebal Technologies: 21 | Rs. 7,00,000
+- nDMatrix: 20 | Rs. 7,00,000
+- Virtusa Regular Coders: 19 | Rs. 5,00,000
+- Virtusa Power Coders: 2 | Rs. 6,50,000
+- Deloitte: 13 | Rs. 4,50,000
+- PwC: 12 | Rs. 6,00,000
+- Verisk (SE): 11 | Rs. 9,01,760
+- Verisk (SDET): 3 | Rs. 8,55,840
+
+=== PLACEMENTS 2025 (ACADEMIC YEAR 2024-25) ===
+Source: https://cvr.ac.in/home4/index.php/placements-2025
+Table Total: 972 | Companies Visiting: ~90 | Highest Offer: Ethereum Foundation (International Offer, EUR 72,000; page summary notes Rs. 72,00,000) | >150 high-salary offers | ~250 offers above Rs. 6 Lakhs.
+
+Company | Selected | Salary (INR unless noted) | Internship
+Ethereum Foundation (International) | 1 | EUR 72,000 | Rs. 150000 (6 mo)
+Amazon (SDE) | 2 | 45,64,000 | Rs. 110000 (6 mo)
+PAYPAL | 1 | 34,00,000 | Rs. 100000 (6 mo)
+Aerius Labs | 1 | 34,00,000 | Rs. 30000 (3 mo)
+Commvault | 1 | 32,99,000 | Rs. 50000 (6 mo)
+Goldman Sachs | 1 | 30,00,000 |
+Meesho | 1 | 22,85,000 | Rs. 100000 (6 mo)
+Oracle | 9 | 19,18,300 | Rs. 50000 (6 mo)
+Morgan Stanley | 1 | 15,73,000 | Rs. 87000 (6 mo)
+Eventbrite | 3 | 11,00,000 | Rs. 50000 (6 mo)
+GAP | 1 | 11,00,000 | Rs. 35000 (6 mo)
+Cadence | 3 | 11,00,000 | Rs. 40000 (6 mo)
+Akrivia HCM | 1 | 10,00,000 | Rs. 20000 (6 mo)
+MAQ Software | 7 | 10,00,000 | Rs. 36000 (12 mo)
+Verisk | 10 | 10,00,000 | Rs. 30000 (12 mo)
+Safertek IT Solutions Pvt. Ltd. | 7 | 10,00,000 | Rs. 25000 (10 mo)
+Oracle | 2 | 10,00,000 | Rs. 50000 (6 mo)
+Lloyds | 2 | 10,00,000 |
+INFOSYS | 24 | 9,50,000 | Rs. 10000 (6 mo)
+ZeroCodeHR | 2 | 9,00,000 | Rs. 32500 (6 mo)
+TCS-Prime | 1 | 9,00,000 |
+AVEVA | 1 | 9,00,000 |
+Pulsegen Technologies Pvt. Ltd. | 1 | 9,00,000 | Rs. 25000 (6 mo)
+HSBC | 15 | 9,00,000 |
+DBS | 1 | 8,50,000 | Rs. 36000 (6 mo)
+Progress | 6 | 8,00,000 | Rs. 40000 (6 mo)
+Ksquare | 4 | 8,00,000 | Rs. 20000 (6 mo)
+Open Text | 36 | 8,00,000 | Rs. 15000 (6 mo)
+Paltech | 3 | 8,00,000 | Rs. 25000 (6 mo)
+Catalog | 4 | 7,70,000 | Rs. 21000 (6 mo)
+CAPGEMINI | 4 | 7,50,000 |
+TCS Digital | 20 | 7,00,022 | Rs. 20000 (6 mo)
+COGNIDA.AI | 2 | 7,00,000 | Rs. 20000 (6 mo)
+Cognizant-GenC Next | 4 | 6,75,000 |
+SAP Labs | 4 | 6,52,000 | Rs. 50000 (12 mo)
+Merilytics | 2 | 6,50,000 | Rs. 25000 (6 mo)
+Accenture-ADV ASE | 3 | 6,50,000 |
+MINFY TECHNOLOGIES | 2 | 6,50,000 | Rs. 15000 (6 mo)
+Alliant Group | 5 | 6,50,000 |
+INFOSYS-DSE | 12 | 6,25,000 |
+PWC | 10 | 6,00,000 | Rs. 35000 (6 mo)
+Ennea Solutions | 2 | 6,00,000 | Rs. 20000 (6 mo)
+ZapCom.AI | 4 | 6,00,000 | Rs. 25000 (6 mo)
+Atlan Technologies Pvt. Ltd. | 1 | 6,00,000 | Rs. 50000 (6 mo)
+Modak Analytics | 9 | 6,00,000 | Rs. 10200 (6 mo)
+Paltech | 5 | 6,00,000 | Rs. 25000 (6 mo)
+CAPGEMINI | 7 | 5,75,000 |
+Global Logic | 21 | 5,57,000 | Rs. 20000 (6 mo)
+Cognizant - GenC Pro | 15 | 5,40,000 |
+Medha Servo | 2 | 5,16,000 | Rs. 36000 (6 mo)
+Business Octane Solutions Pvt. Ltd. | 3 | 5,01,372 |
+DataBeat Consulting Pvt. Ltd. | 1 | 5,00,000 | Rs. 20000 (6 mo)
+Alliens Group | 1 | 5,00,000 |
+ZELIS | 11 | 5,00,000 | Rs. 25000 (6 mo)
+Amista Solutions India | 1 | 5,00,000 | Rs. 25000 (6 mo)
+DATAECONOMY | 8 | 5,00,000 |
+Akrivia HCM | 2 | 4,50,000 | Rs. 20000 (12 mo)
+Accenture-ASE | 11 | 4,50,000 |
+ANBLICKS | 4 | 4,50,000 | Rs. 5000 (6 mo)
+CtrlS Cloud4c | 2 | 4,50,000 |
+CAPGEMINI | 22 | 4,25,000 |
+UST | 4 | 4,25,000 |
+Dun & Bradstreet | 5 | 4,20,000 | Rs. 20000 (6 mo)
+NTT DATA | 16 | 4,07,700 |
+DataBeat Consulting Pvt. Ltd. | 2 | 4,00,000 | Rs. 20000 (6 mo)
+Modak Analytics | 20 | 4,00,000 | Rs. 10200 (6 mo)
+Cognizant - GenC | 70 | 4,00,000 | Rs. 12000 (6 mo)
+DELOITTE (CG) | 7 | 4,00,000 |
+Paras Electronics | 3 | 4,00,000 | Rs. 12000 (4 mo)
+UTS | 1 | 4,00,000 | Rs. 15000 (4 mo)
+Amazon | 22 | 3,82,000 |
+Zenwork Digital India Pvt. Ltd. | 2 | 3,80,000 |
+Inox Air Pvt Ltd. | 4 | 3,75,058 |
+India Cement | 1 | 3,75,000 |
+INFOSYS | 146 | 3,60,000 | Rs. 10000 (6 mo)
+Flyct | 1 | 3,60,000 | Rs. 30000 (6 mo)
+TCS Ninja | 48 | 3,50,000 | Rs. 20000 (6 mo)
+Blue Cloud Softech | 3 | 3,50,000 | Rs. 15000 (3 mo)
+Tech Mahindra | 94 | 3,25,000 |
+
+=== PLACEMENTS 2024 (ACADEMIC YEAR 2023-24) ===
+Source: https://cvr.ac.in/home4/index.php/placements-2024
+Table Total: 906 | Companies Visiting: ~75 | Highest Offer: Rs. 32,99,000 (Commvault; summary notes Rs. 33,00,000) | ~225 offers above Rs. 6 Lakhs.
+
+Company | Selected | Salary (INR) | Internship
+Commvault | 2 | 32,99,000 | Rs. 50000 (12 mo)
+ORACLE (GBU JD) | 14 | 19,18,300 | Rs. 50000 (12 mo)
+Cadence | 2 | 17,30,000 | Rs. 40000 (11 mo)
+GAP | 5 | 11,00,000 | Rs. 35000 (6 mo)
+FACTSET | 2 | 10,08,905 | Rs. 30000 (6 mo)
+Infosys | 3 | 9,50,000 | Rs. 33000 (6 mo)
+Verisk | 8 | 9,20,000 | Rs. 30000 (12 mo)
+SYNOPSYS | 1 | 8,17,140 |
+PALTECH | 8 | 8,00,000 | Rs. 12500 (12 mo)
+Accolite | 6 | 8,00,000 | Rs. 20000 (6 mo)
+Cotiviti India Private Limited | 5 | 7,54,439 | Rs. 25000 (6 mo)
+RealPage | 30 | 7,50,000 | Rs. 20000 (6 mo)
+Capgemini | 12 | 7,50,000 | Rs. 25000 (6 mo)
+Alliant | 11 | 7,00,000 |
+DeltaX | 2 | 7,00,000 | Rs. 25000 (4 mo)
+TCS-Digital | 38 | 7,00,000 | Rs. 20000 (6 mo)
+Cognizant-NEXT | 7 | 6,75,000 | Rs. 20000 (6 mo)
+SAP | 3 | 6,52,000 | Rs. 27000 (12 mo)
+Simplify VMS | 2 | 6,50,000 | Rs. 20000 (12 mo)
+Merilytics | 1 | 6,50,000 | Rs. 25000 (6 mo)
+Accenture-Advanced ASE | 16 | 6,50,000 | Rs. 20000 (6 mo)
+PALTECH | 11 | 6,00,000 | Rs. 12500 (12 mo)
+eAppSys | 3 | 6,00,000 | Rs. 20000 (6 mo)
+PwC India Acceleration Centers | 12 | 6,00,000 | Rs. 35000 (6 mo)
+ORACLE CDS | 8 | 6,00,000 | Rs. 50000 (12 mo)
+Modak Analytics LLP | 14 | 6,00,000 | Rs. 10200 (6 mo)
+Capgemini | 2 | 5,75,000 | Rs. 25000 (6 mo)
+Global Logic | 26 | 5,57,000 | Rs. 20000 (6 mo)
+Cognizant-PRO | 11 | 5,40,000 | Rs. 20000 (6 mo)
+UNISTRING | 8 | 5,00,000 | Rs. 20000 (6 mo)
+Smarten | 1 | 5,00,000 | Rs. 20000 (6 mo)
+MAGNAQUEST | 5 | 5,00,000 | Rs. 25000 (6 mo)
+Vigocare | 2 | 5,00,000 | Rs. 20000 (6 mo)
+Allcloud | 2 | 5,00,000 |
+Accenture-ASE | 238 | 4,50,000 | Rs. 16000 (6 mo)
+IBM | 14 | 4,50,000 | Rs. 25000 (6 mo)
+MALABAR | 4 | 4,50,000 |
+Persistent | 12 | 4,41,000 |
+Accenture HackDiva | 18 | 4,30,000 | Rs. 15000 (6 mo)
+Capgemini | 31 | 4,25,000 | Rs. 25000 (6 mo)
+CYIENT | 4 | 4,20,000 |
+KEKA | 1 | 4,00,000 | Rs. 15000 (6 mo)
+AMAZON | 5 | 4,00,000 | Rs. 20000 (6 mo)
+Cognizant-GenC | 37 | 4,00,000 | Rs. 20000 (6 mo)
+INOX Air Products | 1 | 3,50,000 |
+TCS-Ninja | 25 | 3,50,000 | Rs. 20000 (6 mo)
+KEOLIS | 5 | 3,25,000 | Rs. 15000 (6 mo)
+Tech Mahindra | 58 | 3,25,000 | Rs. 15000 (6 mo)
+FOXCONN | 13 | 3,00,000 |
+
+=== PLACEMENTS 2023 (ACADEMIC YEAR 2022-23) ===
+Source: https://cvr.ac.in/home4/index.php/placements-2023
+Table Total: 1,503 | Companies Visiting: ~100 | Highest Offer: Deutsche Bank EUR 64,500 (summary notes Rs. 57,50,000) | >100 offers above Rs. 10 Lakhs; ~300 above Rs. 6 Lakhs.
+
+Top Highlights (2022-23):
+- Deutsche Bank: 1 | EUR 64,500.00
+- Amazon-SDE: 2 | Rs. 44,00,000 | Internship Rs. 110000 (6 mo)
+- Amazon-WOW: 2 | Rs. 44,00,000 | Internship Rs. 110000 (6 mo)
+- Commvault: 4 | Rs. 29,00,000 | Internship Rs. 40000 (6 mo)
+- Silicon Labs: 1 | Rs. 23,25,657
+- Lowe's India: 1 | Rs. 18,36,800
+- Oracle: 19 | Rs. 18,26,610 | Internship Rs. 50000 (6 mo)
+- Shopup: 1 (Rs. 18,00,000) + 1 (Rs. 14,00,000)
+- Darwin Box: 1 | Rs. 16,00,000
+- Cadence: 10 | Rs. 13,00,000 | Internship Rs. 40000 (11 mo)
+- Oracle (EWGBU): 9 | Rs. 12,68,580
+- Futurense Technologies: 2 | Rs. 12,50,000
+- IBM: 2 | Rs. 11,00,000
+- Amazon-SE: 9 | Rs. 10,00,000
+- Broadridge: 7 | Rs. 10,00,000
+- Brane Enterprises (SD): 15 | Rs. 10,00,000
+- Brane Enterprises (T-360): 19 | Rs. 10,00,000
+- Volume Recruiters: TCS-Ninja 93 (Rs. 3,36,877), Virtusa 81 (Rs. 5,50,000), Cognizant GenC 80 (Rs. 4,00,000), DXC 78 (Rs. 4,20,000), Accenture ASE 71 (Rs. 4,50,000), Sutherland 64 (Rs. 3,00,000), Capgemini 61 (Rs. 4,25,000), HCL 46 (Rs. 4,25,000), Ericsson 45 (Rs. 3,75,000), Infosys SE 44 (Rs. 3,60,000), Legato 39 (Rs. 4,50,000).
+
+=== PLACEMENTS 2022 (ACADEMIC YEAR 2021-22) ===
+Source: https://cvr.ac.in/home4/index.php/placements-2022
+Table Total: 2,106 (first year crossing 2,000 placements) | Companies Visiting: 125+ | Highest Offer: Rs. 47,00,000 (Microsoft) | >75 offers above Rs. 10 Lakhs.
+
+Top Highlights (2021-22):
+- Microsoft: 1 | Rs. 47,00,000
+- Amazon-SDE: 3 | Rs. 44,15,000 | Internship Rs. 80000 (6 mo)
+- Amazon-WOW: 1 | Rs. 30,50,000 | Internship Rs. 80000 (6 mo)
+- Commvault: 3 | Rs. 29,79,000 | Internship Rs. 40000 (6 mo)
+- Upstox: 1 | Rs. 28,00,000
+- Morgan Stanley: 1 | Rs. 26,00,000
+- Cisco: 1 | Rs. 22,00,000
+- Scaler Academy (Off campus): 2 | Rs. 22,00,000
+- Oracle CGBU / UGBU: 6 + 7 | Rs. 16,64,580
+- Darwin Box: 1 | Rs. 15,00,000
+- ShopUp: 3 | Rs. 12,00,000
+- Accolite: 14 | Rs. 11,00,000
+- Lowe's India: 1 | Rs. 11,00,000
+- MTX: 27 | Rs. 10,40,000
+- Broadridge: 25 | Rs. 10,00,000
+- Phenom People: 4 | Rs. 10,00,000
+- Volume Recruiters: Cognizant GenC 179 (Rs. 4,00,000), Wipro Elite TalentneXT 165 (Rs. 3,50,000), Accenture ASE 147 (Rs. 4,50,000), TCS Ninja 134 (Rs. 3,36,875), Wipro NTH 117 (Rs. 3,50,000), Capgemini 91 (Rs. 4,00,000), OpenText 87 (Rs. 7,25,000), DXC 79 (Rs. 3,60,000), HCL 63 (Rs. 3,65,000), Cognizant GenC Elevate 52 (Rs. 5,40,000).
+
+=== HISTORICAL PLACEMENT TOTALS (FROM CVR.AC.IN) ===
+- 2018-19 (https://cvr.ac.in/home4/index.php/placements-2019): 751 total offers, ~90 companies, highest Rs. 30,25,000 (Amazon SDE, 7 selected).
+- 2016-17 (https://cvr.ac.in/home4/index.php/placements-2017): 665 total offers, highest Rs. 16,00,000 (Commvault 2, Amazon Dev 6, Adobe 2).
+- 2013-14 (https://cvr.ac.in/home4/index.php/placements-2014): 369 total offers, 30+ companies, highest Rs. 14.5 Lakhs.
+- 2012-13 (https://cvr.ac.in/home4/index.php/placements-2013): 206 total offers, average salary Rs. 3.6 Lakhs.

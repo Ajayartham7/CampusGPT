@@ -25,6 +25,7 @@ ENV/
 backend/vector_db_dir/
 backend/data/
 backend/rag_data/
+backend/storage/
 
 # ── Testing & coverage ───────────────────────────────────────
 .pytest_cache/

@@ -1,0 +1,1 @@
+"""CampusGPT FastAPI backend package."""

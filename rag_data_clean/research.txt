@@ -1,0 +1,62 @@
+SECTION: Research, Innovation, Patents, and NewGen IEDC
+SOURCE: https://cvr.ac.in/home4/index.php/research/, https://cvr.ac.in/newgen2/index.php/patents, https://cvr.ac.in/newgen2/index.php/2-uncategorised?start=40
+EXTRACTED DATE: 2026-12-23
+
+=== RESEARCH OVERVIEW AND POLICY ===
+Source: https://cvr.ac.in/home4/index.php/research/
+Specialized Research Centres:
+- EDC / NewGen Incubation Center
+- UAV Design Center
+- Center for Advanced Antenna Design
+- Nano Technology Materials Research Center
+
+Faculty and Ph.D. Support:
+- Paid study leave: 6 months, up to three times during Ph.D.
+- Ph.D. Allowance: Rs. 60,000
+- Ph.D. Progress Incentives: Rs. 25,000 at three stages of Ph.D. progress
+- Full access to digital library and e-resources.
+
+Research Outputs and Milestones:
+- Over 2,000 research papers published in SCOPUS and Web of Science journals.
+- 22 professors recognized as research guides / supervisors.
+- Publishes CVR Journal of Science & Technology (established in 2011).
+- Regular workshops and seminars on Research Methodology, IPR, Entrepreneurship, and Skill Development.
+- 2025 Patent Milestone: CVR published "One Patent a Day" in 2025.
+- C2S Program: Received state-of-the-art EDA Tools under the Chips to Startup (C2S) Program.
+- Apple Lab: Established on campus.
+
+=== EDC / IIC / NEWGEN IEDC ===
+- Institution's Innovation Council (IIC) rated 4 stars.
+- Selected for NewGen IEDC program.
+- Note: Main EDC and IIC pages on cvr.ac.in embed PDF viewers whose full text could not be extracted automatically.
+
+=== NEWGEN IEDC ADVISORY BOARD ===
+Source: https://cvr.ac.in/newgen2/index.php/2-uncategorised?start=40
+- Dr. K. Ramamohan Reddy, Principal, CVRCE (Chairperson)
+- Mr. Naveen Vasishta, Representative of NSTEDB, Govt. of India
+- Mr. S.B. Sareen, Director, Dept. of Projects, Govt. of India, EDII
+- Prof. P. Viswanath, Chief Coordinator of NewGen IEDC (Member Secretary), CVRCE
+- Dr. Sainath M., Executive Director, ICFAI Foundation for Higher Education Innovation & Entrepreneurship Council
+- Mr. Mahesh Patil, Head, Amphenol India
+- Dr. Shivakiran M.S., CEO, AIC-SKU Confederation, Sri Krishnadevaraya University
+- Mr. P. Rambabu, Managing Director, RATO Communications and Electronics Pvt. Ltd.
+- Mr. Gajavelli Kalyan, AGM, SBI, Hyderabad
+- Mr. Abhinav Atthota, Alumnus, Founder, Workroom Automation
+- Mr. Tushar Malpani, Alumnus, Co-Founder, Hopnet Communications LLP
+- Prof. L.C. Siva Reddy, Professor & Vice-Principal, CVRCE
+- Prof. Ch. V.R.S. Gopala Krishna, Professor, CVRCE
+- Dr. P. Vanishree Sah, Coordinator of NewGen IEDC, CVRCE
+
+=== SAMPLE PATENTS PUBLISHED (NEWGEN IEDC PORTAL) ===
+Source: https://cvr.ac.in/newgen2/index.php/patents
+1. Data Analytics Powered Smart Precision Farming to Increase Crop Yield | App No: 202341008759 | Published: 24/03/2023
+   Innovators: Dr. S. Praveen Chakkravathy, Gaddam Vivek, Sahithi Vangala, Gopu Saikiran, Dudekula Anwar Basha, Pulijala Bharath Chandra
+2. Machine Learning Powered IoT Weather Station to Predict the Rate of Urbanization | App No: 202341008760 | Published: 24/03/2023
+   Innovators: Dr. S. Praveen Chakkravathy, Gaddam Vivek, Sahithi Vangala, Gopu Saikiran, Dudekula Anwar Basha, Pulijala Bharath Chandra, Kurukuti Yasash
+3. Data Analytics Powered Health Care Solution to Prevent Maternal Death in Rural Areas | App No: 202341027936 A | Published: 05/05/2023
+   Innovators: Dr. S. Praveen Chakkravathy, Mohit Jain, Akshit Reddy, Shaik Mahammed Sahil
+4. Machine Learning Powered Model to Determine the Shelf Life of Fruits and Vegetables | App No: 202341027934 A | Published: 05/05/2023
+   Innovators: Dr. S. Praveen Chakkravathy, Sri Sai Nandini Anugu, Nukala Rikitha, Nandipati Jyothsna Santhoshi
+5. Eco Transport System for Smart City | App No: 201641030050 | Published: 16/08/2019
+   Innovator: G. Venkateswarlu
+6. Jute Branches Cutting Machine | App No: 201841037739 | Published: 24/03/2021

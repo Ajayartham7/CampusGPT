@@ -1,0 +1,251 @@
+SECTION: Governance, Committees, Board of Studies, and Associate Deans
+SOURCE: https://cvr.ac.in/home4/
+EXTRACTED DATE: 2026-12-23
+
+=== GOVERNING BODY ===
+Source: https://cvr.ac.in/home4/index.php/governing-body
+
+1. Dr. Raghava V Cherabuddi - Chairman
+2. Smt. Sujana Cherabuddi - Member
+3. Dr. Noel Nain Deep - Member
+4. Sri. Avinash Lattupalli - Member
+5. Dr. K. Rama Sastri, Professor Emeritus (CE) & Director, CVRCE (Educationist) - Member
+6. Nominee of JNTUH: Dr. G. Krishna Mohana Rao, Sr. Prof. of ME & Director, Directorate of University Examinations, JNTUH UCESTH - Member
+7. Nominee of the Commissioner of Technical Education, Government of Telangana, Hyderabad - Member
+8. Sri. V. Rajanna, President - Technology, Software & Services, Partner Eco Systems & Alliances, Tata Consultancy Services, Hyderabad (Industrialist) - Member
+9. Dr. P. Subba Rao, Chairman & Managing Director, Ananth Technologies Pvt. Ltd., Hyderabad (Industrialist) - Member
+10. Prof. Ramesh Loganathan, Professor of Practice & Head of Research/Innovation, Outreach, IIIT Hyderabad - Member
+11. Dr. P. Uma Maheshwara Reddy, Professor of ME & Associate Dean-Research, CVRCE - Member
+12. Sri. S. Narayana Reddy, Manager, CVRCE - Member
+13. Dr. K. Ramamohan Reddy, Professor of CE & Principal, CVRCE - Member Secretary
+14. Prof. L. C. Siva Reddy, Professor Emeritus, CSE & Vice Principal - Special Invitee
+
+=== ACADEMIC COMMITTEE ===
+Source: https://cvr.ac.in/home4/index.php/academic-committee
+
+1. Dr. K. Ramamohan Reddy, Professor of CE - Principal
+2. Professor L.C. Siva Reddy, Professor of CSE - Vice-Principal
+3. Dr. Nayanathara K.S, Professor of ECE - Dean-Academics
+4. Dr. B. Naga Malleswara Rao, Professor & Head of CE - Member
+5. Dr. A. Vani Vathsala, Professor & Head of CSE - Member
+6. Dr. R Usha Rani, Professor & Head of CSE (AI&ML) - Member
+7. Dr. S.V. Suryanarayana, Professor & Head of CSE (DS) - Member
+8. Dr. Sunitha Maddhi, Professor & Head of CSE (CS) - Member
+9. Dr. P. Srinivasa Rao, Professor & Head of ECE - Member
+10. Dr. G. Sree Lakshmi, Professor & Head of EEE - Member
+11. Dr. S. Harivardhagini, Professor & Head of EIE - Member
+12. Dr. Bipin Bihari Jaya Singh, Professor & Head of IT - Member
+13. Dr. M. Venkata Ramana, Professor & Head of Mech. - Member
+14. Dr. G. Bikshamaiah, Professor of Physics & Head of H&S - Member
+15. Dr. S. Venkateshwarlu, Professor of EEE & Controller of Examinations - Member
+
+=== ACADEMIC COUNCIL ===
+Source: https://cvr.ac.in/home4/index.php/academic-council
+
+1. Dr. K. Ramamohan Reddy, Professor of CE & Principal - Chairman
+2. Dr. M. Madhavi Latha, Sr. Professor of ECE, JNTUH UCESTH - Nominee of JNTUH
+3. Dr. G. Vijaya Kumari, Sr. Professor of CSE, JNTUH UCESTH - Nominee of JNTUH
+4. Dr. M.V.S.S.Giridhar, Professor of Water Resources, JNTUH UCESTH - Nominee of JNTUH
+5. Dr. K. Shyamala, Professor of CSE, Osmania University, Hyderabad - Member
+6. Dr. M. S. Y. Siva Prasad, Project Director, RCI, DRDO Hyderabad - Member
+7. Sri. P V S Maruthi Rao, Vidcentum Technologies Pvt. Ltd., Hyderabad - Member
+8. Sri. C. Muralidhar, General Manager (Aero Group), Electronics Corporation India Limited, Hyderabad - Member
+9. Dr. B. Naga Malleswara Rao, Professor, Head of CE and Associate Dean, Infrastructure & Approvals - Member
+10. Dr. A. Vani Vathsala, Professor & Head of CSE - Member
+11. Dr. H.N. Lakshmi, Professor & Associate Dean ET - Member
+12. Dr. R Usha Rani, Professor & Head of CSE (AI&ML) - Member
+13. Dr. S.V. Suryanarayana, Professor & Head of CSE (DS) - Member
+14. Dr. Sunitha Maddhi, Professor & Head of CSE (CS) - Member
+15. Dr. P. Srinivasa Rao, Professor & Head of ECE - Member
+16. Dr. G. Sree Lakshmi, Professor & Head of EEE - Member
+17. Dr. S. Harivardhagini, Professor & Head of EIE - Member
+18. Dr. Bipin Bihari Jaya Singh, Professor & Head of IT - Member
+19. Dr. M. Venkata Ramana, Professor & Head of ME - Member
+20. Dr. G. Bikshamaiah, Professor of Physics & Head of H&S - Member
+21. Dr. S. Suguna Mallika, Professor of CSE & Coordinator of B.Tech CSBS programme - Invitee
+22. Dr. S. Venkateshwarlu, Professor of EEE & Controller of Examinations - Member
+23. Ms. Vijaya Mair, Dean, Career Development Centre - Member
+24. Dr. C. Ramesh, Professor of CSE & Associate Dean, Students' Affairs - Teacher of the College
+25. Mr. B.Satish, Associate Professor, EIE - Teacher of the College
+26. Dr. K. Rama Sastri, Professor Emeritus, Civil Engineering & Director - Invitee
+27. Prof. L. C. Siva Reddy, Professor Emeritus, CSE & Vice Principal - Invitee
+28. Dr. K. Lal Kishore, Professor Emeritus, ECE & Dean-Research - Member
+29. Dr. M.V. Seshagiri Rao, Professor of CE & Dean-Planning & Coordination - Invitee
+30. Dr. Nayanathara K.S., Professor of ECE & Dean-Academics - Member Secretary
+
+=== BOARD OF STUDIES (AS OF NOVEMBER 17, 2025) ===
+Source: https://cvr.ac.in/home4/index.php/board-of-studies
+Chairperson, Joint Board of Studies: Dr. Ramamohan Reddy Kasa, Principal
+
+--- Civil Engineering ---
+- Dr. B. Naga Malleswara Rao (HoD, Civil Engineering; Associate Dean I&A) - Chairman
+- Dr. M. V. Seshagiri Rao (Dean - Planning & Coordination) - Member
+- Dr. K. Ramamohan Reddy (Professor of Civil Engineering) - Member
+- Dr. T. Muralidhara Rao (Professor of Civil Engineering) - Member
+- Dr. V. Vinayaka Ram (BITS Hyderabad; Academic Council Nominee) - Member
+- Dr. M.V.S. Sreedhar (Osmania University; Academic Council Nominee) - Member
+- Dr. P. Srilakshmi (JNTUH UCESTH; University Nominee) - Member
+- Er. C. Lakshmi Narayana (M/S Spatial Consultants; Industry Nominee) - Member
+- Mr. Koushik Reddy Dachireddy (Director, DVN Infra Projects; Alumnus) - Member
+- Dr. K. Rama Sastri (Professor Emeritus, CE) - Special Invitee
+- Ms. Vijaya Mair (Associate Dean - Corporate & Campus Relations) - Special Invitee
+- Dr. N. Narayana (Professor of Civil Engineering) - Special Invitee
+
+--- Computer Science and Business Systems (CSBS) ---
+- Dr. S. Suguna Mallika (Professor of CSE, CVRCE) - Chairperson
+- Dr. K. Venkatesh Sharma, Dr. D. Durga Bhavani, Dr. V. Dattatreya, Dr. G. Balakrishna (CVRCE) - Members
+- Dr. Vanisree Shah (Associate Professor, H&S, CVRCE) - Member
+- Dr. P.V. Sudha (Osmania University; Academic Council Nominee) - Member
+- Dr. Swarupa Rani (University of Hyderabad; Academic Council Nominee) - Member
+- Dr. K. Sahu Chatrapati (JNTUH UCEJ; University Nominee) - Member
+- Ms. Varsha Amar (Senior Business Leader, TCS) - Industry Expert
+- Mr. Krishna Teja Vemuri (Senior SDE, Apple India; Alumnus) - Member
+- Ms. Vijaya Mair - Special Invitee
+
+--- Computer Science and Engineering (CSE) ---
+- Dr. A. Vani Vathsala (HoD, CSE, CVRCE) - Chairperson
+- Dr. M. Raghava (Associate Dean - Alumni Affairs), Dr. B. Rambabu (Associate Dean - Faculty Affairs), Dr. C. Ramesh (Associate Dean - Student Affairs), Dr. N. Subhash Chandra - Members
+- Dr. K. Shyamala (Osmania University), Dr. Naveen Nekuri (University of Hyderabad) - Academic Council Nominees
+- Dr. P. Swetha (JNTUH UCESTH) - University Nominee
+- Dr. Krishna Kishore Dhara (Chief Innovation Officer, Bourntec Solutions) - Industry Expert
+- Amulya Sri Pulijala (Computer Scientist E, NRSC ISRO Hyderabad; Alumnus) - Member
+- Ms. Vijaya Mair - Special Invitee
+
+--- CSE (Artificial Intelligence & Machine Learning) ---
+- Dr. R. Usha Rani (HoD, CSE AI&ML) - Chairperson
+- Dr. H. N. Lakshmi, Dr. Jagadeshwara Rao, Dr. T. Venkataramana, Dr. Y. Sowmya Reddy - Members
+- Dr. P. Swetha (JNTUH UCEJ) - University Nominee
+- Dr. Satish Narayana Srirama, Dr. Vineeth Chand Padmanabhan Nair (University of Hyderabad) - Academic Council Nominees
+- Mr. Samvaran Kashyap R. (Red Hat India Pvt. Ltd.) - Industry Expert
+- Mr. Meghashyam Pasunoori (Co-Founder & COO, Soham AI; Alumnus) - Member
+- Ms. Vijaya Mair - Special Invitee
+
+--- CSE (Cyber Security) ---
+- Dr. M. Sunitha (HoD, CSE Cyber Security) - Chairman
+- Dr. H. N. Lakshmi, Dr. B. Vikranth, Dr. M. Radha, Dr. R. Raja - Members
+- Dr. K. Sahu Chatrapati (JNTUH UCEJ) - University Nominee
+- Professor Siba K. Udgata, Professor N. Rukma Rekha (University of Hyderabad) - Academic Council Nominees
+- Dr. P. R. Lakshmi Eshwari (Scientist G & Centre Head, C-DAC Hyderabad) - Industry Expert
+- Raghavendra Tungaturthi (Software Engineering Manager, Google Hyderabad; Alumnus) - Member
+- Ms. Vijaya Mair - Special Invitee
+
+--- CSE (Data Science) ---
+- Dr. S. Venkata Suryanarayana (HoD, CSE Data Science) - Chairman
+- Dr. H. N. Lakshmi, Dr. N. Satyanarayana, Dr. M. Varaprasad Rao, Dr. K.L.N.C. Prakash - Members
+- Dr. K. Sahu Chatrapati (JNTUH UCEJ) - University Nominee
+- Dr. P. S. V. S. Sai Prasad, Dr. Srinivasa Rao B. (University of Hyderabad) - Academic Council Nominees
+- Krishna Gangadhar (AI/ML Engineer and Data Scientist, Inovalon India) - Industry Expert
+- Sri Charan M. (Senior Solutions Engineer, Digital Ocean; Alumnus) - Member
+- Ms. Vijaya Mair - Special Invitee
+
+--- Electrical & Electronics Engineering (EEE) ---
+- Dr. G. Sree Lakshmi (HoD, EEE) - Chairman
+- Dr. S. Venkateshwarlu, Dr. K. Shashidhar Reddy, Dr. Ch. Lokeshwara Reddy, Dr. R. Naveena Bhargavi - Members
+- Dr. A. Jaya Laxmi (JNTUH UCESTH) - University Nominee
+- Dr. P. Satish Kumar Peddapelli (Osmania University), Professor Ravikumar Bhimasingu (IIT Hyderabad) - Academic Council Nominees
+- Dr. V.A.S. Muralidhar Bathula (DGM, BHEL Corporate R&D), Mr. M. Raghava Krishna (Medha Servo Drives) - Industry Representatives
+- Mr. B. Kiran Kumar Reddy (TGSPDCL; Alumnus) - Member
+- Ms. Vijaya Mair - Special Invitee
+
+--- Electronics & Communication Engineering (ECE) ---
+- Dr. P. Srinivasa Rao (HoD, ECE) - Chairperson
+- Dr. Nayanathara K. S., Dr. K. Yedukondalu, Dr. K. Lalithendra, Dr. T. Esther Rani - Members
+- Dr. Dhiraj Sunehra (JNTUH UCER) - University Nominee
+- Dr. P. Naveen Kumar (Osmania University), Dr. G.V.V. Sharma (IIT Hyderabad) - Academic Council Nominees
+- Mr. Tilak Chand Meka (Synopsys Hyderabad), Mr. Sivaprasad Peddakotla (Qualcomm Hyderabad) - Industry Representatives
+- Mr. Vuppunuthula Ashwith Goud (Synopsys Hyderabad; Alumnus) - Member
+- Ms. Vijaya Mair - Special Invitee
+- Invitees: Dr. Humaira Nishat, Dr. G. Ravi Shankar Reddy, Dr. T. Swapna, Dr. O. Venkata Krishna
+
+--- Electronics and Instrumentation Engineering (EIE) ---
+- Dr. S. Harivardhagini (HoD, EIE) - Chairperson
+- Dr. Narendra B. Mustare, Mr. B. Satish, Dr. D. Shyam Prasad, Dr. K. Uday - Members
+- Dr. Sushmee Badhulika (IIT Hyderabad), Dr. B. Rajendra Naik (Osmania University) - Academic Council Nominees
+- Dr. Dhiraj Sunehra (JNTUH UCER) - University Nominee
+- Mallikarjunarao Marella (Aurobindo Pharma Ltd.) - Industry Representative
+- Jadam Venkat Rohit (Adani Defence and Aerospace; Alumnus) - Member
+- Ms. Vijaya Mair - Special Invitee
+- Invitees: Dr. Suresh Kumar Chiluka, Dr. V. Sreelatha Reddy
+
+--- Information Technology (IT) ---
+- Dr. Bipin Bihari Jayasingh (HoD, IT) - Chairman
+- Dr. J. Sengathir, Dr. A. Mallareddy, Dr. CVS. Satyamurty, Dr. A. Seetharam Nagesh - Members
+- Dr. P. Swetha (JNTUH UCEJ) - University Nominee
+- Dr. M. Venkat Das (Osmania University), Dr. Salman Abdul Moiz (University of Hyderabad) - Academic Council Nominees
+- Mr. Pranab Bharadwaj (AVP Delivery Head, Infosys Hyderabad) - Industry Representative
+- Mr. Sudarshan Sunder Rajan (Wells Fargo Hyderabad; Alumnus) - Member
+- Professor L. C. Siva Reddy (Vice-Principal) - Invitee
+- Ms. Vijaya Mair - Special Invitee
+
+--- Mechanical Engineering ---
+- Dr. M. Venkata Ramana (HoD, Mechanical) - Chairman
+- Dr. P. Uma Maheshwera Reddy, Dr. G. Mrudula, Dr. K. Kishore Kumar, Dr. M. Harinath Reddy - Members
+- Dr. G. Krishna Mohan Rao (JNTUH UCESTH) - University Nominee
+- Dr. P. Ramesh Babu (Osmania University), Professor Srinivas Prakash Regalla (BITS Pilani Hyderabad) - Academic Council Nominees
+- Dr. B. Koteswara Rao (GM, COMSAT Systems Pvt. Ltd.) - Industry Representative
+- Ms. Gauri Khalane (Titagarh Firema Engineering Services; Alumna) - Member
+- Ms. Vijaya Mair - Special Invitee
+
+--- Humanities and Sciences Sub-Boards (Chairman: Dr. G. Bhikshamaiah, HoD H&S; Special Invitee: Ms. Vijaya Mair) ---
+- Chemistry: Dr. Ch. Anjaneyulu, Dr. A. Venugopal, Dr. K. Venkatesan, Dr. G. Hima Bindu; Dr. K. Vidya (JNTUH); Dr. B. Manohar, Dr. J. Ramchander (OU); Dr. A. Venugopal (CSIR-IICT).
+- English: Dr. T. Hymavathi, Ms. Bhawani Balasubramaniam, Dr. K. Bhanu Rekha, Dr. Jaya Verma; Dr. N. V. S. N. Lakshmi (JNTUH); Prof. Parimala Kulkarni (OU); Dr. Madhavi Gayathri Raman (EFLU).
+- Environmental Science: Dr. P. Manikya Reddy, Dr. K.T. Padma Priya, Dr. A. Rohini, Ms. M. Srudeepthi; Dr. T. Vijaya Lakshmi (JNTUH); Dr. Ramadevi Bhukya, Prof. A. Sabitha Rani (OU); Dr. C. Sudhakar Reddy (NRSC).
+- Management Science: Dr. P. Vanishree Sah, Dr. E. Uma Reddy, Mr. P.V.S.H. Sastry, Dr. Hemanth Kumar Shastry; Dr. Sindhu (JNTUH); Dr. B. Raja Shekhar, Prof. Chetan Srivastava (UoH); Mr. Venkata Naga Vijay Hanumantha Rao Vinnakota (Infosys); Dr. M. S. Bhat (Invitee).
+- Mathematics: Dr. B. Shankar, Dr. G. Sreedhar Sarma, Mr. Y. Srikanth Mahadev, Dr. B. Vittal; Dr. B. Ravindra Reddy (JNTUH); Dr. B. Krishna Reddy, Dr. V. Dhana Lakshmi (OU); Dr. D. Sudheer Reddy (ADRIN, Dept. of Space).
+- Physics: Dr. Ashok Kumar Singh, Dr. V. Seetha Rama Raju, Dr. Raghavendra Kulkarni, Dr. Sheik Ahmmed; Dr. K. Venkateswara Rao (Registrar, JNTUH); Dr. M. Prasad, Dr. N. V. Prasad (OU); Dr. Koppoju Suresh (ARCI).
+
+=== ASSOCIATE DEANS ===
+
+1. Associate Dean, Academics: Dr. Yedukondalu Kamatham, Ph.D.
+   Source: https://cvr.ac.in/home4/index.php/associate-deans/associate-dean-academics
+   Email: adean.academics@cvr.ac.in
+   Qualifications: B.Tech. ECE (Nagarjuna University, 1998), M.Tech. Optoelectronics & Laser Technology (CUSAT, 2001), Ph.D. ECE (Osmania University, 2013).
+   Profile: 23 years teaching experience; former Principal of Bhoj Reddy Engineering College for Women. 63 research articles (26 IEEE), 6 Springer book chapters; Fellow of IETE, Senior Member IEEE, Life Member ISTE. Research: GNSS signal processing, optical/wireless communications, deep learning, biomedical signal processing.
+
+2. Associate Dean, Accreditations: Dr. Lalithendra Kurra, Ph.D.
+   Source: https://cvr.ac.in/home4/index.php/associate-deans/associate-dean-accreditations
+   Email: adean.accreditations@cvr.ac.in
+   Qualifications: B.E. ECE (Arunai Engineering College, 2001), M.Tech. Radar & Microwave (Andhra University, 2004), Ph.D. (IIT Delhi, 2015).
+   Profile: Professor of ECE, Professor In-Charge Library, and former HoD ECE (Oct 2017 - June 2023). Coordinates NAAC, NBA, and NIRF accreditations/rankings. Fellow IETE, Life Member ISTE, Member IEEE.
+
+3. Associate Dean, Alumni Affairs: Dr. Raghava M, Ph.D.
+   Source: https://cvr.ac.in/home4/index.php/associate-deans/associate-dean-alumni-affairs-2
+   Email: adean.alumni@cvr.ac.in
+   Qualifications: M.Sc. Math (Pondicherry Univ., 2000), M.Tech. CST (Mysore Univ., 2003), Ph.D. CS (University of Hyderabad, 2017).
+   Profile: Professor of CSE (joined CVR in 2003). Associate Dean Alumni Affairs since 2021, IQAC Coordinator, BoS(CSE) member, SPOC for Smart India Hackathon. Research: Image Processing, Random Fields, ML/DL.
+
+4. Associate Dean, Approvals & Infrastructure: Dr. B.N. Malleswara Rao, Ph.D.
+   Source: https://cvr.ac.in/home4/index.php/associate-deans/associate-dean-approvals-accreditations
+   Email: adean.approvals@cvr.ac.in
+   Qualifications: AMIE Civil, M.Tech. & Ph.D. Civil (NIT Warangal).
+   Profile: 24 years industry and teaching experience; 43 papers; 5 sponsored projects worth Rs. 42.35 lakhs (AICTE, DST, UGC). Handles JNTUH affiliation, AICTE approvals, and infrastructure requirements.
+
+5. Associate Dean, Faculty Affairs: Dr. Bandi Rambabu, Ph.D.
+   Source: https://cvr.ac.in/home4/index.php/associate-deans/associate-dean-faculty-affairs
+   Email: adean.faculty@cvr.ac.in
+   Qualifications: B.Tech. CSE (JNTUH), M.Tech. & Ph.D. CSE (Osmania University).
+   Profile: Professor of CSE (joined 2004, 22 years experience). 20 SCI/SCOPUS publications, 10 Indian patents. Oversees faculty workload, FDPs, recruitment, and faculty welfare.
+
+6. Associate Dean, First Year Engineering: Dr. Lakshmi H N, Ph.D.
+   Source: https://cvr.ac.in/home4/index.php/associate-deans/associate-dean-first-year-engineering
+   Email: hn.lakshmi@cvr.ac.in
+   Qualifications: B.E. (BMS College, Bangalore), M.S. (BITS Pilani, 2001), Ph.D. CS (University of Hyderabad, 2016).
+   Profile: ~25 years teaching experience; joined CVR in 2006. Former Associate Dean Emerging Technologies (2024-2026); Associate Dean First Year Engineering from June 2026. 30+ papers, 2 book chapters.
+
+7. Associate Dean, Hostel Affairs: Dr. S. Venkateshwarlu, Ph.D.
+   Source: https://cvr.ac.in/home4/index.php/associate-deans/associate-dean-hostel-affairs
+   Email: adean.hostelaffairs@cvr.ac.in
+   Qualifications: B.Tech. EEE, M.Tech. (NIT Warangal), Ph.D. (Osmania University).
+   Profile: Professor of EEE (32 years experience), former HoD EEE (2013-2023), Controller of Examinations, NewGen IEDC Coordinator. Oversees two boys' and two girls' hostels (1,250+ students) with 8 female wardens, 5 male wardens, and 9 faculty incharges.
+
+8. Associate Dean, Research: Dr. P. Uma Maheshwera Reddy, Ph.D.
+   Source: https://cvr.ac.in/home4/index.php/associate-deans/associate-dean-research
+   Email: adean.research@cvr.ac.in
+   Qualifications: B.Tech. (SKU, 2000), M.Tech. Gold Medalist (VTU, 2004), Ph.D. Mechanical (BITS Pilani, 2015).
+   Profile: 20+ years experience; Associate Dean Research since 2023; 50+ SCIE/Scopus articles, 3 IPRs. Convener of ICE3MT conferences (2020, 2022, 2024).
+
+9. Associate Dean, Student Affairs: Dr. C. Ramesh, Ph.D.
+   Source: https://cvr.ac.in/home4/index.php/associate-deans/associate-dean-student-affairs
+   Email: adean.students@cvr.ac.in
+   Qualifications: B.E. CSE (MJCET, 2000), M.Tech. CS (JNTUH, 2005), Ph.D. CSE (JNTUH, 2022).
+   Profile: Professor of CSE (joined CVR in 2001); Associate Dean Student Affairs since 2023. Teaches Full Stack Java, Web Tech, Data Mining, DBMS; provides student advising, mentoring, and Java Full Stack placement training.
